@@ -1,0 +1,6 @@
+# ignore data files
+data/raw/
+data/processed/
+
+# virtual environment
+.venv/
