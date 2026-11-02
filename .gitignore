@@ -4,3 +4,9 @@ data/processed/
 
 # virtual environment
 .venv/
+
+# ignore embeddings
+data/embeddings/
+
+# ignore index files
+indexes/
