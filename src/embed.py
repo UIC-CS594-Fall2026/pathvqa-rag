@@ -2,10 +2,10 @@ import torch
 from transformers import CLIPModel, CLIPProcessor
 
 
-def load_plip():
+def load_plip(name="vinid/plip"):
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    model = CLIPModel.from_pretrained("vinid/plip").to(device).eval()
-    processor = CLIPProcessor.from_pretrained("vinid/plip")
+    model =CLIPModel.from_pretrained(name).to(device).eval()
+    processor = CLIPProcessor.from_pretrained(name)
     return model, processor
 
 
