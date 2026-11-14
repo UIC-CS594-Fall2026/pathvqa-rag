@@ -10,3 +10,7 @@ data/embeddings/
 
 # ignore index files
 indexes/
+
+# ignore cache files
+__pycache__/
+*.pyc

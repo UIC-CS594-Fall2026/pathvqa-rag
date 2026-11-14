@@ -1,0 +1,34 @@
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+import pandas as pd
+
+from src.rag import build_prompt, generate, load_store, neighbours, random_neighbours
+
+OUT = ROOT / "data" / "outputs" / "text_only_generations.csv"
+OUT.parent.mkdir(parents=True, exist_ok=True)
+
+store = load_store()
+subset = pd.read_csv(ROOT / "data" / "processed" / "test_subset.csv")
+done = set()
+if OUT.exists():
+    old = pd.read_csv(OUT)
+    done = set(zip(old["image_id"], old["condition"]))
+
+cache = {}  # identical prompts (the no-retrieval one) are generated only once
+for n, (split, image_id, clean) in enumerate(zip(subset["split"], subset["image_id"], subset["clean"]), 1):
+    conditions = [("none", []), ("random5", random_neighbours(store, 5, int(image_id[:8], 16)))]
+    conditions += [(f"k{k}", neighbours(store, split, image_id, k)) for k in (1, 3, 5, 10)]
+    for name, descs in conditions:
+        if (image_id, name) in done:
+            continue
+        prompt = build_prompt(descs)
+        if prompt not in cache:
+            cache[prompt] = generate(prompt)
+        row = pd.DataFrame([{"split": split, "image_id": image_id, "clean": clean,
+                             "condition": name, "prompt": prompt, "output": cache[prompt]}])
+        row.to_csv(OUT, mode="a", header=not OUT.exists(), index=False)
+    print(n, "/", len(subset))
