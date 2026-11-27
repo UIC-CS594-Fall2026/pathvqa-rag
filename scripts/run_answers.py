@@ -8,11 +8,12 @@ import pandas as pd
 
 from src.rag import generate
 
-OUT = ROOT / "data" / "outputs" / "text_only_answers.csv"
-CONDITIONS = ["none", "random5", "k1", "k3", "k5", "k10", "oracle"]
+RUN = sys.argv[1] if len(sys.argv) > 1 else "text_only"
+OUT = ROOT / "data" / "outputs" / f"{RUN}_answers.csv"
+CONDITIONS = ["none", "random5", "k1", "k3", "k5", "k10"] + (["oracle"] if RUN == "text_only" else [])
 
 questions = pd.read_csv(ROOT / "data" / "processed" / "question_set.csv")
-gens = pd.read_csv(ROOT / "data" / "outputs" / "text_only_generations.csv")
+gens = pd.read_csv(ROOT / "data" / "outputs" / f"{RUN}_generations.csv")
 corpus = pd.read_csv(ROOT / "data" / "processed" / "corpus.csv").fillna("")
 
 # the description each version provides: the generated text, or the image's own text for the oracle

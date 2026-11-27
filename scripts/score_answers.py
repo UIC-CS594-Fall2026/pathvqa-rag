@@ -1,14 +1,16 @@
 import re
+import sys
 from collections import Counter
 from pathlib import Path
 
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-ORDER = ["none", "random5", "k1", "k3", "k5", "k10", "oracle"]
+RUN = sys.argv[1] if len(sys.argv) > 1 else "text_only"
+ORDER = ["none", "random5", "k1", "k3", "k5", "k10"] + (["oracle"] if RUN == "text_only" else [])
 
 q = pd.read_csv(ROOT / "data" / "processed" / "question_set.csv")
-a = pd.read_csv(ROOT / "data" / "outputs" / "text_only_answers.csv").fillna("")
+a = pd.read_csv(ROOT / "data" / "outputs" / f"{RUN}_answers.csv").fillna("")
 print("answers:", len(a), "(expected", len(q) * len(ORDER), ")")
 d = a.merge(q.drop(columns=["image_id"]), left_on="qid", right_index=True)
 
@@ -35,8 +37,7 @@ def f1_recall(pred, gold):
 d["parsed"] = d["pred"].map(yes_no).notna()
 d["correct"] = d["pred"].map(yes_no) == d["ans"]
 d[["f1", "recall"]] = d.apply(lambda r: f1_recall(r["pred"], r["ans"]), axis=1, result_type="expand")
-d.to_csv(ROOT / "data" / "outputs" / "text_only_scored.csv", index=False)
-
+d.to_csv(ROOT / "data" / "outputs" / f"{RUN}_scored.csv", index=False)
 
 def table(df):
     closed, opened = df[df["closed"]], df[~df["closed"]]

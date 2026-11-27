@@ -4,6 +4,7 @@ import faiss
 import numpy as np
 import ollama
 import pandas as pd
+import io
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = "qwen3-vl:4b-instruct"
@@ -45,10 +46,35 @@ def build_prompt(descriptions):
     )
 
 
-def generate(prompt, max_tokens=120):
+def generate(prompt, max_tokens=120, image=None):
+    message = {"role": "user", "content": prompt}
+    if image is not None:
+        message["images"] = [image]
     reply = ollama.chat(
         model=MODEL,
-        messages=[{"role": "user", "content": prompt}],
+        messages=[message],
         options={"temperature": 0, "num_ctx": 4096, "num_predict": max_tokens},
     )
     return reply.message.content.strip()
+
+def load_image_bytes(ds, img_map, split, image_id, max_side=448):
+    row = int(img_map[(img_map["split"] == split) & (img_map["image_id"] == image_id)]["row"].iloc[0])
+    img = ds[split][row]["image"].convert("RGB")
+    img.thumbnail((max_side, max_side))
+    buf = io.BytesIO()
+    img.save(buf, format="PNG")
+    return buf.getvalue()
+
+
+def build_vlm_prompt(descriptions):
+    if not descriptions:
+        return "Write one sentence describing this pathology image."
+    cases = "\n".join(f"{i}) {d}" for i, d in enumerate(descriptions, 1))
+    return (
+        "This is a new pathology image. These are descriptions of similar images, "
+        "listed from most to least similar:\n"
+        f"{cases}\n"
+        "Write one sentence describing the new image. Take diagnoses and findings only from these "
+        "descriptions, and use the image to decide which of them fit. "
+        "Do not add any diagnosis that is not listed."
+    )
