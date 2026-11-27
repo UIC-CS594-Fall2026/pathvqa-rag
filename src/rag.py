@@ -45,10 +45,10 @@ def build_prompt(descriptions):
     )
 
 
-def generate(prompt):
+def generate(prompt, max_tokens=120):
     reply = ollama.chat(
         model=MODEL,
         messages=[{"role": "user", "content": prompt}],
-        options={"temperature": 0, "num_ctx": 4096, "num_predict": 120},
+        options={"temperature": 0, "num_ctx": 4096, "num_predict": max_tokens},
     )
     return reply.message.content.strip()
