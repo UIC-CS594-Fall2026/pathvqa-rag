@@ -1,9 +1,10 @@
+import sys
 from pathlib import Path
 
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-for run in ("text_only", "vlm"):
+for run in (sys.argv[1:] or ("text_only", "vlm")):
     d = pd.read_csv(ROOT / "data" / "outputs" / f"{run}_generations.csv")
     out = d["output"].fillna("")
     d["words"] = out.str.split().str.len()

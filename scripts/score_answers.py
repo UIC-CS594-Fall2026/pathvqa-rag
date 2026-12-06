@@ -7,10 +7,9 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 RUN = sys.argv[1] if len(sys.argv) > 1 else "text_only"
-ORDER = ["none", "random5", "k1", "k3", "k5", "k10"] + (["oracle"] if RUN == "text_only" else [])
-
 q = pd.read_csv(ROOT / "data" / "processed" / "question_set.csv")
 a = pd.read_csv(ROOT / "data" / "outputs" / f"{RUN}_answers.csv").fillna("")
+ORDER = [c for c in ["none", "random5", "k1", "k3", "k5", "k10", "oracle"] if c in set(a["condition"])]
 print("answers:", len(a), "(expected", len(q) * len(ORDER), ")")
 d = a.merge(q.drop(columns=["image_id"]), left_on="qid", right_index=True)
 

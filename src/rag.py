@@ -21,28 +21,42 @@ def load_store():
     return vecs, meta, meta[is_train].reset_index(drop=True), index
 
 
-def neighbours(store, split, image_id, k):
+def _texts(rows, fields):
+    if not fields:
+        return rows["description"].tolist()
+    out = []
+    for d, t, l, ft in zip(rows["description"], rows["tags"].fillna(""),
+                           rows["location"].fillna(""), rows["from_tags"].fillna(False)):
+        extra = [x for x in (f"labels: {t}" if t else "", f"location: {l}" if l else "") if x]
+        out.append(d if ft or not extra else f"{d} ({'; '.join(extra)})")  # from_tags notes already contain them
+    return out
+
+
+def neighbours(store, split, image_id, k, fields=False):
     vecs, meta, train, index = store
     row = meta.index[(meta["split"] == split) & (meta["image_id"] == image_id)][0]
     _, ids = index.search(vecs[row:row + 1], k)
-    return train.loc[ids[0], "description"].tolist()
+    return _texts(train.loc[ids[0]], fields)
 
 
-def random_neighbours(store, k, seed):
-    return store[2]["description"].sample(k, random_state=seed).tolist()
+def random_neighbours(store, k, seed, fields=False):
+    return _texts(store[2].sample(k, random_state=seed), fields)
 
 
-def build_prompt(descriptions):
+def build_prompt(descriptions, fields=False):
     if not descriptions:
         return "Write one sentence describing a pathology image."
     cases = "\n".join(f"{i}) {d}" for i, d in enumerate(descriptions, 1))
+    note = (" Labels and location in brackets belong to that description. When you use a finding "
+        "from a case, also give its organ system or location if listed. Do not mention "
+        "anything that is missing or not listed.") if fields else ""
     return (
         "These are descriptions of pathology images that look similar to a new image, "
         "listed from most to least similar:\n"
         f"{cases}\n"
         "Write one sentence describing the new image. Use only findings that appear in these "
         "descriptions. Prefer findings shared by several of them; if they disagree, rely on the "
-        "first ones. Do not add any diagnosis or detail that is not listed."
+        "first ones. Do not add any diagnosis or detail that is not listed." + note
     )
 
 
@@ -66,15 +80,18 @@ def load_image_bytes(ds, img_map, split, image_id, max_side=448):
     return buf.getvalue()
 
 
-def build_vlm_prompt(descriptions):
+def build_vlm_prompt(descriptions, fields=False):
     if not descriptions:
         return "Write one sentence describing this pathology image."
     cases = "\n".join(f"{i}) {d}" for i, d in enumerate(descriptions, 1))
+    note = (" Labels and location in brackets belong to that description. When you use a finding "
+            "from a case, also give its organ system or location if listed. Do not mention "
+            "anything that is missing or not listed.") if fields else ""
     return (
         "This is a new pathology image. These are descriptions of similar images, "
         "listed from most to least similar:\n"
         f"{cases}\n"
         "Write one sentence describing the new image. Take diagnoses and findings only from these "
         "descriptions, and use the image to decide which of them fit. "
-        "Do not add any diagnosis that is not listed."
+        "Do not add any diagnosis that is not listed." + note
     )
