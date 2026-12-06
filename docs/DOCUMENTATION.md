@@ -138,13 +138,13 @@ Run time on my laptop: about 90 seconds per image for the text-only run (all six
 The dataset is downloaded into `data/raw/` on first use.
 
 ```powershell
-jupyter notebook notebooks\01_explore.ipynb     # dataset audit, writes data\processed\image_map.csv
+jupyter notebook notebooks\data_exploration.ipynb     # dataset audit, writes data\processed\image_map.csv
 python scripts\build_corpus.py                  # writes data\processed\corpus.csv
 python scripts\embed_images.py                  # PLIP embeddings (CLIP with arguments)
 python scripts\build_chroma.py                  # Chroma collection in indexes\chroma
 ```
 
-The notebooks `02_indexes`, `03_outliers` and `04_retrieval_eval` build the FAISS indexes, the typicality scores and the retrieval tables.
+The notebooks `indexes`, `outliers` and `retrieval_eval` build the FAISS indexes, the typicality scores and the retrieval tables.
 
 ### Test set and questions
 
