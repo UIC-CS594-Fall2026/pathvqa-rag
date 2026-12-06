@@ -1,0 +1,1687 @@
+qid,image_id,condition,pred
+0,dfa64906f9304d232d768622f1515037,random5,no
+0,dfa64906f9304d232d768622f1515037,k3,no
+0,dfa64906f9304d232d768622f1515037,k10,no
+1,6814d34614abf4251e65f9d570d1a886,random5,no
+1,6814d34614abf4251e65f9d570d1a886,k3,no
+1,6814d34614abf4251e65f9d570d1a886,k10,no
+2,6dc3b0d10d0affae57e59ced37b934f8,random5,no
+2,6dc3b0d10d0affae57e59ced37b934f8,k3,no
+2,6dc3b0d10d0affae57e59ced37b934f8,k10,no
+3,29ce883dcbaff8bad284a72befe9e16f,random5,no
+3,29ce883dcbaff8bad284a72befe9e16f,k3,yes
+3,29ce883dcbaff8bad284a72befe9e16f,k10,yes
+4,0e2727d8c525f9dbea9ef00c5999d09b,random5,no
+4,0e2727d8c525f9dbea9ef00c5999d09b,k3,no
+4,0e2727d8c525f9dbea9ef00c5999d09b,k10,no
+5,5ceb37b649ddf92bc8e4658538152564,random5,"tumorous follicles, vascularized"
+5,5ceb37b649ddf92bc8e4658538152564,k3,melanoma cells
+5,5ceb37b649ddf92bc8e4658538152564,k10,basaloid cells
+6,233e4d3316756b6c9e775f578c259d94,random5,It does not show spinal cord injury.
+6,233e4d3316756b6c9e775f578c259d94,k3,It does not show spinal cord injury.
+6,233e4d3316756b6c9e775f578c259d94,k10,It does not show spinal cord injury.
+7,643b762329d0c501c5cfbf7cace368e0,random5,no
+7,643b762329d0c501c5cfbf7cace368e0,k3,no
+7,643b762329d0c501c5cfbf7cace368e0,k10,no
+8,f8d0d76fd7a1144ecbe3e1c78f721e20,random5,oral region
+8,f8d0d76fd7a1144ecbe3e1c78f721e20,k3,lung
+8,f8d0d76fd7a1144ecbe3e1c78f721e20,k10,lung
+9,ca440d604ae476fea08bd9c717acaaf6,random5,Abnormal coronary artery ostia location
+9,ca440d604ae476fea08bd9c717acaaf6,k3,Follicular adenoma
+9,ca440d604ae476fea08bd9c717acaaf6,k10,Follicular adenoma
+10,391e20d85ecf20a1ca3991107ba1f712,random5,no
+10,391e20d85ecf20a1ca3991107ba1f712,k3,yes
+10,391e20d85ecf20a1ca3991107ba1f712,k10,yes
+11,42dab668906f5b20a12871d268b41c9a,random5,Adrenal gland specimen with filament-like structure
+11,42dab668906f5b20a12871d268b41c9a,k3,fibrous material
+11,42dab668906f5b20a12871d268b41c9a,k10,Cotton-like substance in fixed tissue with brownish liquid
+12,870efa6bd59b0850bdceb31b4779d574,random5,no
+12,870efa6bd59b0850bdceb31b4779d574,k3,no
+12,870efa6bd59b0850bdceb31b4779d574,k10,no
+13,42dab668906f5b20a12871d268b41c9a,random5,no
+13,42dab668906f5b20a12871d268b41c9a,k3,yes
+13,42dab668906f5b20a12871d268b41c9a,k10,yes
+14,d0162b3789196139201b6fd1b5e8bfc4,random5,Splenomegaly with cirrhosis
+14,d0162b3789196139201b6fd1b5e8bfc4,k3,Malignant thymoma with cava invasion
+14,d0162b3789196139201b6fd1b5e8bfc4,k10,Malignant thymoma with cystic lesions and tumor invasion
+15,9a9bc432403113be2354c4d76f09c70f,random5,Not specified in description.
+15,9a9bc432403113be2354c4d76f09c70f,k3,Not applicable — no white node described.
+15,9a9bc432403113be2354c4d76f09c70f,k10,Not specified in description.
+16,ea6e6788137c43483a77e096cd5411c5,random5,no
+16,ea6e6788137c43483a77e096cd5411c5,k3,no
+16,ea6e6788137c43483a77e096cd5411c5,k10,no
+17,ecb3688aa86c976b1ac60b4726415775,random5,Brain abscess
+17,ecb3688aa86c976b1ac60b4726415775,k3,Fibrous meningioma on right petrous bone
+17,ecb3688aa86c976b1ac60b4726415775,k10,Fibrous meningioma
+18,18d56704bf32524a5b27f90daf16b0b4,random5,Sacrococcygeal teratoma
+18,18d56704bf32524a5b27f90daf16b0b4,k3,Pancreatic fat necrosis
+18,18d56704bf32524a5b27f90daf16b0b4,k10,Adrenal cortical nodule
+19,7ad4cd840d3b083e6a81a1b9ed8a8906,random5,Not applicable to brain pathology image.
+19,7ad4cd840d3b083e6a81a1b9ed8a8906,k3,Not applicable to brain tissue image provided.
+19,7ad4cd840d3b083e6a81a1b9ed8a8906,k10,Not specified in description.
+20,b75396b29296dedc1a35c9e32453bcfc,random5,lung parenchyma
+20,b75396b29296dedc1a35c9e32453bcfc,k3,lung
+20,b75396b29296dedc1a35c9e32453bcfc,k10,Lung
+21,840774f4faa69356c89e1e394b23053f,random5,Inflammatory infiltrates
+21,840774f4faa69356c89e1e394b23053f,k3,"Not applicable — description refers to female reproductive system, not respiratory bronchioles."
+21,840774f4faa69356c89e1e394b23053f,k10,"Not applicable — description is of uterine leiomyoma, not respiratory bronchioles."
+22,c8057e359de3e6dcd5cb33d05c86e4b6,random5,Acute myelogenous leukemia in skin with necrosis and infiltration
+22,c8057e359de3e6dcd5cb33d05c86e4b6,k3,Pituitary infarct
+22,c8057e359de3e6dcd5cb33d05c86e4b6,k10,Infarct or pancreatic fat necrosis
+23,6dc3b0d10d0affae57e59ced37b934f8,random5,Not specified in description.
+23,6dc3b0d10d0affae57e59ced37b934f8,k3,Not specified in description.
+23,6dc3b0d10d0affae57e59ced37b934f8,k10,not specified in description
+24,06ad7d4334690d9b672d1889499fec3c,random5,no
+24,06ad7d4334690d9b672d1889499fec3c,k3,yes
+24,06ad7d4334690d9b672d1889499fec3c,k10,yes
+25,4a8e4c09f626938259e3373bf0b79a6b,random5,no
+25,4a8e4c09f626938259e3373bf0b79a6b,k3,no
+25,4a8e4c09f626938259e3373bf0b79a6b,k10,no
+26,391e20d85ecf20a1ca3991107ba1f712,random5,Spleen infarct several days old
+26,391e20d85ecf20a1ca3991107ba1f712,k3,Myocardial infarction with complications
+26,391e20d85ecf20a1ca3991107ba1f712,k10,Heart with myocardial infarction and associated damage
+27,140b7e0aef18a6ce2c147c821cbb7c00,random5,no
+27,140b7e0aef18a6ce2c147c821cbb7c00,k3,no
+27,140b7e0aef18a6ce2c147c821cbb7c00,k10,No
+28,b75396b29296dedc1a35c9e32453bcfc,random5,Pathological lung parenchyma with diffuse pink staining and cellular debris
+28,b75396b29296dedc1a35c9e32453bcfc,k3,Acute organized lung infarct
+28,b75396b29296dedc1a35c9e32453bcfc,k10,Acute organized lung infarct
+29,702f5c7fa6dd54050d0eda6b870f2a0b,random5,no
+29,702f5c7fa6dd54050d0eda6b870f2a0b,k3,no
+29,702f5c7fa6dd54050d0eda6b870f2a0b,k10,no
+30,828f3a83ff8cf0a87c1e145c583992cd,random5,"Brain lesion with inflammatory cells, consistent with glioma."
+30,828f3a83ff8cf0a87c1e145c583992cd,k3,Lymph node with cytomegalovirus infection
+30,828f3a83ff8cf0a87c1e145c583992cd,k10,Lymph node with cytomegalovirus infection
+31,fcb260fe043bf3195b943247e6df2c8c,random5,no
+31,fcb260fe043bf3195b943247e6df2c8c,k3,no
+31,fcb260fe043bf3195b943247e6df2c8c,k10,no
+32,b26646ad3a2a92ce296ddaa150128ce7,random5,no
+32,b26646ad3a2a92ce296ddaa150128ce7,k3,yes
+32,b26646ad3a2a92ce296ddaa150128ce7,k10,yes
+33,28f32088a5fd042f014db35f72dd78b3,random5,hemolytic anemia
+33,28f32088a5fd042f014db35f72dd78b3,k3,hemolytic anemia
+33,28f32088a5fd042f014db35f72dd78b3,k10,hemolytic anemia
+34,e6012b91a0d427129b30d36eb547336f,random5,Siamese twins placenta with large cord
+34,e6012b91a0d427129b30d36eb547336f,k3,Pinworms in gastrointestinal system
+34,e6012b91a0d427129b30d36eb547336f,k10,Pinworms in gastrointestinal system
+35,d0162b3789196139201b6fd1b5e8bfc4,random5,no
+35,d0162b3789196139201b6fd1b5e8bfc4,k3,no
+35,d0162b3789196139201b6fd1b5e8bfc4,k10,no
+36,dca50dd64974f19b4751418588781783,random5,Not specified in description.
+36,dca50dd64974f19b4751418588781783,k3,Not specified in description.
+36,dca50dd64974f19b4751418588781783,k10,Not specified in description.
+37,9bfeb483a7c8e0c889fa7583790b1e16,random5,no
+37,9bfeb483a7c8e0c889fa7583790b1e16,k3,no
+37,9bfeb483a7c8e0c889fa7583790b1e16,k10,yes
+38,233e4d3316756b6c9e775f578c259d94,random5,no
+38,233e4d3316756b6c9e775f578c259d94,k3,no
+38,233e4d3316756b6c9e775f578c259d94,k10,no
+39,4cdbe2e06c62a81007e65b93f1b5c233,random5,Le cells with displaced neutrophil lobes.
+39,4cdbe2e06c62a81007e65b93f1b5c233,k3,Not described.
+39,4cdbe2e06c62a81007e65b93f1b5c233,k10,"Not applicable — image is of brain, cryptococcal meningitis, not prostatitis."
+40,6bac70e02fd327ebbec0f47ac332526f,random5,no
+40,6bac70e02fd327ebbec0f47ac332526f,k3,no
+40,6bac70e02fd327ebbec0f47ac332526f,k10,no
+41,5aa32612d9534f7fa729437059502262,random5,Thoracic spine and ribs radiograph
+41,5aa32612d9534f7fa729437059502262,k3,Extensive vascular lesions in the heart on postmortem x-ray.
+41,5aa32612d9534f7fa729437059502262,k10,Extensive vertebral lesions in ribcage and spine on x-ray.
+42,7bdbfddd313f9b1903fd5286fa66ee5d,random5,no
+42,7bdbfddd313f9b1903fd5286fa66ee5d,k3,no
+42,7bdbfddd313f9b1903fd5286fa66ee5d,k10,no
+43,c16f307fee17a6267f64274ee4ef521d,random5,Necrotic ulcer on great toe
+43,c16f307fee17a6267f64274ee4ef521d,k3,Gangrene of the foot
+43,c16f307fee17a6267f64274ee4ef521d,k10,Gangrene of the foot
+44,de4d9fdc805c4bb6279fb3e30aa1c33a,random5,no
+44,de4d9fdc805c4bb6279fb3e30aa1c33a,k3,no
+44,de4d9fdc805c4bb6279fb3e30aa1c33a,k10,no
+45,094eb0bc82c9411b69d2b7fd56db3967,random5,no
+45,094eb0bc82c9411b69d2b7fd56db3967,k3,no
+45,094eb0bc82c9411b69d2b7fd56db3967,k10,no
+46,702f5c7fa6dd54050d0eda6b870f2a0b,random5,yes
+46,702f5c7fa6dd54050d0eda6b870f2a0b,k3,yes
+46,702f5c7fa6dd54050d0eda6b870f2a0b,k10,no
+47,9b2cba54286a769b49e847a262b2888f,random5,no
+47,9b2cba54286a769b49e847a262b2888f,k3,no
+47,9b2cba54286a769b49e847a262b2888f,k10,no
+48,c27ed21d546545447f351dee75662cad,random5,Basement membrane
+48,c27ed21d546545447f351dee75662cad,k3,Reticulin stain
+48,c27ed21d546545447f351dee75662cad,k10,mesangial hypercellularity
+49,b362990d395c235354c5d331a458e551,random5,Sarcoidosis with multinucleated giant cells and asteroid bodies
+49,b362990d395c235354c5d331a458e551,k3,Senile endometrial polyp
+49,b362990d395c235354c5d331a458e551,k10,Benign cystic teratoma of the ovary
+50,2ba940ece7ff4ea9b950295dea7d3f7a,random5,no
+50,2ba940ece7ff4ea9b950295dea7d3f7a,k3,no
+50,2ba940ece7ff4ea9b950295dea7d3f7a,k10,no
+51,bff3a3421b421e12fd7e1a132814829e,random5,no
+51,bff3a3421b421e12fd7e1a132814829e,k3,no
+51,bff3a3421b421e12fd7e1a132814829e,k10,no
+52,5d349e9b993e306b2eff73f20ca33aaa,random5,Not specified in description.
+52,5d349e9b993e306b2eff73f20ca33aaa,k3,"Not applicable — description refers to angiogram and coronary arteries, not bile ducts."
+52,5d349e9b993e306b2eff73f20ca33aaa,k10,"Not applicable — image is an angiogram of cardiovascular system, not bile ducts."
+53,4f6aa4fb3da1fb2abbe475c4f0181f16,random5,bone marrow
+53,4f6aa4fb3da1fb2abbe475c4f0181f16,k3,lymph node
+53,4f6aa4fb3da1fb2abbe475c4f0181f16,k10,lymph node
+54,98d5b30a38a67f594d732d580d979595,random5,nuclei
+54,98d5b30a38a67f594d732d580d979595,k3,casts
+54,98d5b30a38a67f594d732d580d979595,k10,Anaplastic tumour cells
+55,3c85551d57f589b93ed0ae8e3969293f,random5,"Genetic susceptibility, environmental factors, autoimmune factors, genetic, constitutional, metabolic factors, decreased insulin secretion, insulin resistance, hyperglycemic state"
+55,3c85551d57f589b93ed0ae8e3969293f,k3,"Genetic, environmental, autoimmune, insulin secretion, insulin resistance"
+55,3c85551d57f589b93ed0ae8e3969293f,k10,"Genetic susceptibility, environmental factors, autoimmune factors, genetic, constitutional, metabolic factors, decreased insulin secretion, insulin resistance"
+56,eb6233b30c69aadbd95448e37eb99f8d,random5,oral lesion consistent with necrotizing sialometaplasia
+56,eb6233b30c69aadbd95448e37eb99f8d,k3,finger lesion resembling genital herpes ulcer
+56,eb6233b30c69aadbd95448e37eb99f8d,k10,Hand lesion on index finger distal phalanx
+57,d0309266e66e87c736b269898e84af8d,random5,Necrotic centers resembling pyoderma gangrenosum
+57,d0309266e66e87c736b269898e84af8d,k3,Paget’s disease of the breast with associated carcinoma
+57,d0309266e66e87c736b269898e84af8d,k10,spindle cell tumor in brain
+58,9c5df96215886e1f3c8abd7a793d30f8,random5,spinal joints
+58,9c5df96215886e1f3c8abd7a793d30f8,k3,Femoral head necrosis with subchondral sclerosis and cysts
+58,9c5df96215886e1f3c8abd7a793d30f8,k10,Bilateral femoral head necrosis
+59,4cdbe2e06c62a81007e65b93f1b5c233,random5,Le bodies in neutrophils
+59,4cdbe2e06c62a81007e65b93f1b5c233,k3,Cryptococcal meningitis
+59,4cdbe2e06c62a81007e65b93f1b5c233,k10,Cryptococcal meningitis
+60,0074556350c38646f9e08908bc2a1688,random5,Not enough info to determine.
+60,0074556350c38646f9e08908bc2a1688,k3,Not specified in description.
+60,0074556350c38646f9e08908bc2a1688,k10,Not enough info to determine.
+61,98d5b30a38a67f594d732d580d979595,random5,pink-stained tissue and blue-stained nuclei
+61,98d5b30a38a67f594d732d580d979595,k3,necrotic epithelial cells
+61,98d5b30a38a67f594d732d580d979595,k10,anaplastic tumour cells
+62,219eda7367eb96c30039b4282e4eb3d3,random5,Pituitary chromaphobe adenoma
+62,219eda7367eb96c30039b4282e4eb3d3,k3,"thyroid follicular adenoma, cystic"
+62,219eda7367eb96c30039b4282e4eb3d3,k10,"thyroid follicular adenoma, cystic"
+63,55aeac449c6190c0d81c60d52db98564,random5,Skin lesions and facial features consistent with a skin and endocrine condition.
+63,55aeac449c6190c0d81c60d52db98564,k3,"Conjoined twins, cephalothoracopagus janiceps"
+63,55aeac449c6190c0d81c60d52db98564,k10,Conjoined twins cephalothoracopagus janiceps
+64,6ae4126d1f53ec6a5b08f64ad83bdabc,random5,no
+64,6ae4126d1f53ec6a5b08f64ad83bdabc,k3,no
+64,6ae4126d1f53ec6a5b08f64ad83bdabc,k10,no
+65,2ba940ece7ff4ea9b950295dea7d3f7a,random5,Tuberculosis lesion in lymph node
+65,2ba940ece7ff4ea9b950295dea7d3f7a,k3,Atherosclerotic lesions in the aorta
+65,2ba940ece7ff4ea9b950295dea7d3f7a,k10,Atherosclerosis in the aorta
+66,7bcebfdcfee1e9c972d27a59abceb5c5,random5,tumor
+66,7bcebfdcfee1e9c972d27a59abceb5c5,k3,soft tissue
+66,7bcebfdcfee1e9c972d27a59abceb5c5,k10,soft tissue
+67,ea6e6788137c43483a77e096cd5411c5,random5,Not described.
+67,ea6e6788137c43483a77e096cd5411c5,k3,Not described.
+67,ea6e6788137c43483a77e096cd5411c5,k10,Not described.
+68,d75125e456c405107e11cded6d68d498,random5,oral region
+68,d75125e456c405107e11cded6d68d498,k3,female reproductive system
+68,d75125e456c405107e11cded6d68d498,k10,female reproductive system
+69,dd083e394eeac3190c6262713905091e,random5,no
+69,dd083e394eeac3190c6262713905091e,k3,no
+69,dd083e394eeac3190c6262713905091e,k10,no
+70,b3f3cb3f24b8148c146e4d9ceaf50f13,random5,no
+70,b3f3cb3f24b8148c146e4d9ceaf50f13,k3,yes
+70,b3f3cb3f24b8148c146e4d9ceaf50f13,k10,yes
+71,af3d3733dfb5908a835748809b7d1f87,random5,Solitary thyroid nodule with capsule
+71,af3d3733dfb5908a835748809b7d1f87,k3,"Talc reaction in pleura, trichrome-stained lung with emphysema."
+71,af3d3733dfb5908a835748809b7d1f87,k10,"Talc reaction in pleura, trichrome stained"
+72,c8057e359de3e6dcd5cb33d05c86e4b6,random5,no
+72,c8057e359de3e6dcd5cb33d05c86e4b6,k3,no
+72,c8057e359de3e6dcd5cb33d05c86e4b6,k10,no
+73,217ab0b1933a99ab7e91fce72cc2474f,random5,Caseation necrosis
+73,217ab0b1933a99ab7e91fce72cc2474f,k3,Rheumatoid nodule
+73,217ab0b1933a99ab7e91fce72cc2474f,k10,Rheumatoid nodule
+74,b41ecaf2703c12b76c3ad01c547d560f,random5,Leydig cells in testicular interstitium
+74,b41ecaf2703c12b76c3ad01c547d560f,k3,Brain infarct from ruptured aneurysm and MCA thrombosis
+74,b41ecaf2703c12b76c3ad01c547d560f,k10,Brain infarct due to aneurysm and artery thrombosis
+75,fcb260fe043bf3195b943247e6df2c8c,random5,no
+75,fcb260fe043bf3195b943247e6df2c8c,k3,yes
+75,fcb260fe043bf3195b943247e6df2c8c,k10,yes
+76,e1e9691045ee47efa3a2ba7469048d3f,random5,Brown-stained cells
+76,e1e9691045ee47efa3a2ba7469048d3f,k3,HBV antigen in hepatobiliary tissue
+76,e1e9691045ee47efa3a2ba7469048d3f,k10,Brown-stained cells in nervous system tissue
+77,d2415fb1f0e306666e04bf26124d30f8,random5,no
+77,d2415fb1f0e306666e04bf26124d30f8,k3,no
+77,d2415fb1f0e306666e04bf26124d30f8,k10,no
+78,e19afbceb86f960cc4501fedd7893389,random5,Uterus with leiomyomas
+78,e19afbceb86f960cc4501fedd7893389,k3,Metastatic prostate carcinoma nodules in abdomen
+78,e19afbceb86f960cc4501fedd7893389,k10,Metastatic prostate carcinoma in abdomen
+79,98d5b30a38a67f594d732d580d979595,random5,no
+79,98d5b30a38a67f594d732d580d979595,k3,no
+79,98d5b30a38a67f594d732d580d979595,k10,no
+80,9cb132bbf153b429ab702a2e7c685ad8,random5,Tumor infiltration in rectal wall
+80,9cb132bbf153b429ab702a2e7c685ad8,k3,Tumor infiltration with ulceration and thickened wall
+80,9cb132bbf153b429ab702a2e7c685ad8,k10,"Tumour infiltration, grey-white, fleshy tissue"
+81,d0309266e66e87c736b269898e84af8d,random5,no
+81,d0309266e66e87c736b269898e84af8d,k3,no
+81,d0309266e66e87c736b269898e84af8d,k10,no
+82,a846c2a73cbbf3e663330634c4795b3c,random5,Stanford classification
+82,a846c2a73cbbf3e663330634c4795b3c,k3,Type B
+82,a846c2a73cbbf3e663330634c4795b3c,k10,Type B dissection
+83,c27ed21d546545447f351dee75662cad,random5,no
+83,c27ed21d546545447f351dee75662cad,k3,no
+83,c27ed21d546545447f351dee75662cad,k10,no
+84,d75125e456c405107e11cded6d68d498,random5,no
+84,d75125e456c405107e11cded6d68d498,k3,no
+84,d75125e456c405107e11cded6d68d498,k10,no
+85,fb5a85481f43b83bcd0be36e10a04263,random5,no
+85,fb5a85481f43b83bcd0be36e10a04263,k3,no
+85,fb5a85481f43b83bcd0be36e10a04263,k10,no
+86,fb5a85481f43b83bcd0be36e10a04263,random5,Not applicable — image is of oral squamous cell carcinoma.
+86,fb5a85481f43b83bcd0be36e10a04263,k3,Tubular structures with eosinophilic cytoplasm and granular debris in nuclei; non-specific chronic inflammation and proliferating vessels at interface.
+86,fb5a85481f43b83bcd0be36e10a04263,k10,"Chronic inflammation, proliferating vessels, eosinophilic cytoplasm, granular nuclear debris."
+87,840774f4faa69356c89e1e394b23053f,random5,Not specified in description.
+87,840774f4faa69356c89e1e394b23053f,k3,not specified
+87,840774f4faa69356c89e1e394b23053f,k10,muscle fibers
+88,fe2c60ff70f36c67b3d150a091b2ffcd,random5,skin
+88,fe2c60ff70f36c67b3d150a091b2ffcd,k3,skin
+88,fe2c60ff70f36c67b3d150a091b2ffcd,k10,Rocky Mountain spotted fever region
+89,2a561337bbfb915723225a96f97b33d8,random5,Lymph node caseation necrosis
+89,2a561337bbfb915723225a96f97b33d8,k3,Heart tissue with fibrosis from chronic rheumatic heart disease
+89,2a561337bbfb915723225a96f97b33d8,k10,Heart with myocardial infarction and associated damage
+90,d0309266e66e87c736b269898e84af8d,random5,Necrotic centers resembling pyoderma gangrenosum
+90,d0309266e66e87c736b269898e84af8d,k3,Paget’s disease of the breast with associated carcinoma
+90,d0309266e66e87c736b269898e84af8d,k10,spindle cell tumor in brain
+91,9578f8a0877d9e218f9f6d607aedb16d,random5,no
+91,9578f8a0877d9e218f9f6d607aedb16d,k3,no
+91,9578f8a0877d9e218f9f6d607aedb16d,k10,no
+92,f8d0d76fd7a1144ecbe3e1c78f721e20,random5,no
+92,f8d0d76fd7a1144ecbe3e1c78f721e20,k3,no
+92,f8d0d76fd7a1144ecbe3e1c78f721e20,k10,no
+93,5d116f135e7da822d489d8207c974c10,random5,Petechiae
+93,5d116f135e7da822d489d8207c974c10,k3,Carcinoma in peritoneal fluid from mixed mesodermal uterine tumor
+93,5d116f135e7da822d489d8207c974c10,k10,Adenocarcinoma from mixed mesodermal uterine tumor in peritoneal fluid
+94,fb5a85481f43b83bcd0be36e10a04263,random5,Not specified in description.
+94,fb5a85481f43b83bcd0be36e10a04263,k3,Not specified in description.
+94,fb5a85481f43b83bcd0be36e10a04263,k10,Not specified in description.
+95,c56757e2f0bb4e5967f1d0866abc2091,random5,Talc reaction in pleura with sclerosing emphysema due to alpha-1 antitrypsin deficiency.
+95,c56757e2f0bb4e5967f1d0866abc2091,k3,Monocyte in coronary artery intima
+95,c56757e2f0bb4e5967f1d0866abc2091,k10,Monocyte in coronary artery intima
+96,06ad7d4334690d9b672d1889499fec3c,random5,no
+96,06ad7d4334690d9b672d1889499fec3c,k3,no
+96,06ad7d4334690d9b672d1889499fec3c,k10,no
+97,bf8cdeae1866d0e47edbcd42e6527373,random5,pituitary
+97,bf8cdeae1866d0e47edbcd42e6527373,k3,cardiovascular vasculature
+97,bf8cdeae1866d0e47edbcd42e6527373,k10,Cervix
+98,391e20d85ecf20a1ca3991107ba1f712,random5,Spleen infarct
+98,391e20d85ecf20a1ca3991107ba1f712,k3,"Myocardial infarction with necrosis, hemorrhage, dissection, and wavey fiber change."
+98,391e20d85ecf20a1ca3991107ba1f712,k10,"Myocardial infarction with necrosis, hemorrhage, dissection, and wavey fiber change."
+99,5d116f135e7da822d489d8207c974c10,random5,Petechiae
+99,5d116f135e7da822d489d8207c974c10,k3,Carcinoma in peritoneal fluid from mixed mesodermal uterine tumor
+99,5d116f135e7da822d489d8207c974c10,k10,Adenocarcinoma from mixed mesodermal uterine tumor in peritoneal fluid
+100,d477c711c411ecd67c3e706ede31b32c,random5,no
+100,d477c711c411ecd67c3e706ede31b32c,k3,no
+100,d477c711c411ecd67c3e706ede31b32c,k10,no
+101,de4d9fdc805c4bb6279fb3e30aa1c33a,random5,Valve
+101,de4d9fdc805c4bb6279fb3e30aa1c33a,k3,thymus
+101,de4d9fdc805c4bb6279fb3e30aa1c33a,k10,thymus
+102,19541132d72958b03cc4d026cf47aa81,random5,Nodular hyperplasia with stromal proliferation
+102,19541132d72958b03cc4d026cf47aa81,k3,Perineural invasion by well differentiated adenocarcinoma in prostate
+102,19541132d72958b03cc4d026cf47aa81,k10,Perineural invasion by well differentiated adenocarcinoma in prostate
+103,31a1a3f47c5348ba051e6a1295939446,random5,"Inclusion bodies, consistent with cytomegalovirus infection."
+103,31a1a3f47c5348ba051e6a1295939446,k3,Anaplastic tumor cells invading stroma around small blood vessels.
+103,31a1a3f47c5348ba051e6a1295939446,k10,"Anaplastic tumour cells invading stroma, forming solid nests, cords, gland-like structures, intraductal growth pattern."
+104,643b762329d0c501c5cfbf7cace368e0,random5,no
+104,643b762329d0c501c5cfbf7cace368e0,k3,no
+104,643b762329d0c501c5cfbf7cace368e0,k10,no
+105,e1e9691045ee47efa3a2ba7469048d3f,random5,no
+105,e1e9691045ee47efa3a2ba7469048d3f,k3,yes
+105,e1e9691045ee47efa3a2ba7469048d3f,k10,no
+106,9a771f5feebe4fe4965ce1bd71a51a60,random5,no
+106,9a771f5feebe4fe4965ce1bd71a51a60,k3,no
+106,9a771f5feebe4fe4965ce1bd71a51a60,k10,no
+107,cc48b0131500e8aa56c5a759dfba7580,random5,no
+107,cc48b0131500e8aa56c5a759dfba7580,k3,no
+107,cc48b0131500e8aa56c5a759dfba7580,k10,no
+108,5aa32612d9534f7fa729437059502262,random5,no
+108,5aa32612d9534f7fa729437059502262,k3,no
+108,5aa32612d9534f7fa729437059502262,k10,no
+109,e6012b91a0d427129b30d36eb547336f,random5,Siamese twins
+109,e6012b91a0d427129b30d36eb547336f,k3,Worms in gastrointestinal system
+109,e6012b91a0d427129b30d36eb547336f,k10,Pinworms
+110,7ef6816e464ee88fc4e0a086438a667b,random5,forearm
+110,7ef6816e464ee88fc4e0a086438a667b,k3,oral cavity
+110,7ef6816e464ee88fc4e0a086438a667b,k10,left cord
+111,4121b19648c87822f7e91260441eb18c,random5,Sarcoidosis lesion in kidney with stripped capsule
+111,4121b19648c87822f7e91260441eb18c,k3,Intranuclear inclusions
+111,4121b19648c87822f7e91260441eb18c,k10,Multinucleated giant cells and asteroid bodies
+112,9578f8a0877d9e218f9f6d607aedb16d,random5,Tuberculosis lesion in lymph node
+112,9578f8a0877d9e218f9f6d607aedb16d,k3,Histological section of liver with hepatobiliary involvement.
+112,9578f8a0877d9e218f9f6d607aedb16d,k10,Primary biliary cirrhosis with hepatobiliary and liver pathology
+113,49e55b83a61496240c72592363252179,random5,no
+113,49e55b83a61496240c72592363252179,k3,no
+113,49e55b83a61496240c72592363252179,k10,no
+114,c8057e359de3e6dcd5cb33d05c86e4b6,random5,no
+114,c8057e359de3e6dcd5cb33d05c86e4b6,k3,no
+114,c8057e359de3e6dcd5cb33d05c86e4b6,k10,no
+115,31f8fad2ad88f1482dcf8df166c9e570,random5,"Not applicable — image is of sclerosing cholangitis, not aortic valve disease."
+115,31f8fad2ad88f1482dcf8df166c9e570,k3,Cusp edges
+115,31f8fad2ad88f1482dcf8df166c9e570,k10,Cusps not fused at center
+116,b2aa88ae80c3363c67a0e34fc0226e13,random5,no
+116,b2aa88ae80c3363c67a0e34fc0226e13,k3,no
+116,b2aa88ae80c3363c67a0e34fc0226e13,k10,no
+117,7e079c2e3fa8896207a53645ed63d909,random5,yes
+117,7e079c2e3fa8896207a53645ed63d909,k3,yes
+117,7e079c2e3fa8896207a53645ed63d909,k10,yes
+118,0364a014bb50b6ff99682aefa031115a,random5,no
+118,0364a014bb50b6ff99682aefa031115a,k3,yes
+118,0364a014bb50b6ff99682aefa031115a,k10,yes
+119,aa0594793d80c9dd8787e16e497cd56a,random5,yes
+119,aa0594793d80c9dd8787e16e497cd56a,k3,no
+119,aa0594793d80c9dd8787e16e497cd56a,k10,no
+120,1b275d7c3d2e0bf0f2cead12fb395b42,random5,no
+120,1b275d7c3d2e0bf0f2cead12fb395b42,k3,no
+120,1b275d7c3d2e0bf0f2cead12fb395b42,k10,no
+121,553807928885bd1ed9a0d3330e155379,random5,adrenal gland tissue
+121,553807928885bd1ed9a0d3330e155379,k3,endocrine tissue
+121,553807928885bd1ed9a0d3330e155379,k10,endocrine tissue
+122,c4a8b28d543cd8c4ff330da8f998fd96,random5,no
+122,c4a8b28d543cd8c4ff330da8f998fd96,k3,no
+122,c4a8b28d543cd8c4ff330da8f998fd96,k10,no
+123,217ab0b1933a99ab7e91fce72cc2474f,random5,no
+123,217ab0b1933a99ab7e91fce72cc2474f,k3,no
+123,217ab0b1933a99ab7e91fce72cc2474f,k10,no
+124,651d86ef338e569576101859906b3cf1,random5,no
+124,651d86ef338e569576101859906b3cf1,k3,no
+124,651d86ef338e569576101859906b3cf1,k10,no
+125,b75396b29296dedc1a35c9e32453bcfc,random5,yes
+125,b75396b29296dedc1a35c9e32453bcfc,k3,yes
+125,b75396b29296dedc1a35c9e32453bcfc,k10,yes
+126,c15a3ebbc852e9a1a6746bed42066c76,random5,Heart
+126,c15a3ebbc852e9a1a6746bed42066c76,k3,postmortem angiogram
+126,c15a3ebbc852e9a1a6746bed42066c76,k10,Cardiovascular system
+127,233e4d3316756b6c9e775f578c259d94,random5,no
+127,233e4d3316756b6c9e775f578c259d94,k3,yes
+127,233e4d3316756b6c9e775f578c259d94,k10,yes
+128,643b762329d0c501c5cfbf7cace368e0,random5,Hyaline filaments at margin of colony.
+128,643b762329d0c501c5cfbf7cace368e0,k3,"Not applicable — image is of cryptococci in CSF, not stratum corneum or hair follicle."
+128,643b762329d0c501c5cfbf7cace368e0,k10,"Not applicable — image describes alveoli, not stratum corneum or hair follicle."
+129,7bcebfdcfee1e9c972d27a59abceb5c5,random5,Tumor
+129,7bcebfdcfee1e9c972d27a59abceb5c5,k3,soft tissue with red muscle remaining
+129,7bcebfdcfee1e9c972d27a59abceb5c5,k10,soft tissue with red muscle remaining
+130,094eb0bc82c9411b69d2b7fd56db3967,random5,no
+130,094eb0bc82c9411b69d2b7fd56db3967,k3,no
+130,094eb0bc82c9411b69d2b7fd56db3967,k10,no
+131,4c7231dffff693928c0fdc91fcf7cefc,random5,no
+131,4c7231dffff693928c0fdc91fcf7cefc,k3,yes
+131,4c7231dffff693928c0fdc91fcf7cefc,k10,yes
+132,140b7e0aef18a6ce2c147c821cbb7c00,random5,Kaposis’s sarcoma
+132,140b7e0aef18a6ce2c147c821cbb7c00,k3,Heart mass
+132,140b7e0aef18a6ce2c147c821cbb7c00,k10,"Excised tumor, likely sacrococcygeal teratoma"
+133,d0309266e66e87c736b269898e84af8d,random5,no
+133,d0309266e66e87c736b269898e84af8d,k3,no
+133,d0309266e66e87c736b269898e84af8d,k10,no
+134,50d8ba73f2d7338bc757b04d489960e3,random5,Tumor with cribriform pattern
+134,50d8ba73f2d7338bc757b04d489960e3,k3,Thyroid gland
+134,50d8ba73f2d7338bc757b04d489960e3,k10,Thyroid gland
+135,c16f307fee17a6267f64274ee4ef521d,random5,no
+135,c16f307fee17a6267f64274ee4ef521d,k3,no
+135,c16f307fee17a6267f64274ee4ef521d,k10,no
+136,870efa6bd59b0850bdceb31b4779d574,random5,"Amyloid derived from calcitonin molecules secreted by neoplastic cells is typically found in **medullary thyroid carcinoma**. However, based"
+136,870efa6bd59b0850bdceb31b4779d574,k3,Not specified in description.
+136,870efa6bd59b0850bdceb31b4779d574,k10,Not specified in description.
+137,3c85551d57f589b93ed0ae8e3969293f,random5,Hyperglycemic state
+137,3c85551d57f589b93ed0ae8e3969293f,k3,Hyperglycemia pathogenesis
+137,3c85551d57f589b93ed0ae8e3969293f,k10,"Pathogenesis of a condition involving genetic, environmental, and autoimmune factors leading to decreased insulin secretion and insulin resistance."
+138,0e2727d8c525f9dbea9ef00c5999d09b,random5,abdominal region
+138,0e2727d8c525f9dbea9ef00c5999d09b,k3,nervous system
+138,0e2727d8c525f9dbea9ef00c5999d09b,k10,Maxillary sinus
+139,a846c2a73cbbf3e663330634c4795b3c,random5,yes
+139,a846c2a73cbbf3e663330634c4795b3c,k3,yes
+139,a846c2a73cbbf3e663330634c4795b3c,k10,yes
+140,06ad7d4334690d9b672d1889499fec3c,random5,cervix
+140,06ad7d4334690d9b672d1889499fec3c,k3,colon
+140,06ad7d4334690d9b672d1889499fec3c,k10,colon
+141,987f41dca2c7f8c2e258198e34178e0f,random5,no
+141,987f41dca2c7f8c2e258198e34178e0f,k3,no
+141,987f41dca2c7f8c2e258198e34178e0f,k10,yes
+142,69e38421d5d3cff51c2b338b73aa6987,random5,"Yellowish, textured mass with irregular surface"
+142,69e38421d5d3cff51c2b338b73aa6987,k3,"Elevated, irregular, yellowish-white nodular lesions"
+142,69e38421d5d3cff51c2b338b73aa6987,k10,"Variegated mass with solid, cystic, honey-combed, cartilage, and bone foci"
+143,28f32088a5fd042f014db35f72dd78b3,random5,Membrane defects
+143,28f32088a5fd042f014db35f72dd78b3,k3,Membrane defects
+143,28f32088a5fd042f014db35f72dd78b3,k10,Defect in anchoring of lipid bilayer to cytoskeleton results in membrane instability and spherocyte formation.
+144,bff3a3421b421e12fd7e1a132814829e,random5,Dissected aneurysm at brain base
+144,bff3a3421b421e12fd7e1a132814829e,k3,Heart with myocardial infarction and repaired septal rupture.
+144,bff3a3421b421e12fd7e1a132814829e,k10,Brain pathology with central opening
+145,5ceb37b649ddf92bc8e4658538152564,random5,Basaloid cells
+145,5ceb37b649ddf92bc8e4658538152564,k3,Basaloid cells infiltrating fibrotic stroma — likely a component of the dermal lesion described.
+145,5ceb37b649ddf92bc8e4658538152564,k10,Basaloid cells
+146,6814d34614abf4251e65f9d570d1a886,random5,Normal liver tissue
+146,6814d34614abf4251e65f9d570d1a886,k3,Lung tissue with histoplasma pneumonia.
+146,6814d34614abf4251e65f9d570d1a886,k10,Histoplasma pneumonia in lung tissue
+147,99ede7728f76895ec4bbf2e358aa8dd8,random5,yes
+147,99ede7728f76895ec4bbf2e358aa8dd8,k3,yes
+147,99ede7728f76895ec4bbf2e358aa8dd8,k10,yes
+148,828f3a83ff8cf0a87c1e145c583992cd,random5,no
+148,828f3a83ff8cf0a87c1e145c583992cd,k3,no
+148,828f3a83ff8cf0a87c1e145c583992cd,k10,no
+149,f19aae7e9e81fe9678f69b1677d11aca,random5,Sacrococcygeal teratoma with muscle and fat
+149,f19aae7e9e81fe9678f69b1677d11aca,k3,Squamous cell carcinoma of the larynx
+149,f19aae7e9e81fe9678f69b1677d11aca,k10,Laryngeal ulceration with candida infection in oral cavity
+150,ae30c9b16f9521be9f01b26d442c41dc,random5,no
+150,ae30c9b16f9521be9f01b26d442c41dc,k3,no
+150,ae30c9b16f9521be9f01b26d442c41dc,k10,no
+151,bf8cdeae1866d0e47edbcd42e6527373,random5,Malignant adenoma
+151,bf8cdeae1866d0e47edbcd42e6527373,k3,Acute inflammation with rolling leukocytes and polymorphonuclear neutrophils
+151,bf8cdeae1866d0e47edbcd42e6527373,k10,Mild dysplasia
+152,9cb132bbf153b429ab702a2e7c685ad8,random5,not specified
+152,9cb132bbf153b429ab702a2e7c685ad8,k3,not specified
+152,9cb132bbf153b429ab702a2e7c685ad8,k10,not specified
+153,2d0874edf3e679f5e4e769e4fd0f52ba,random5,Lymph follicles
+153,2d0874edf3e679f5e4e769e4fd0f52ba,k3,Papillary intraductal adenocarcinoma
+153,2d0874edf3e679f5e4e769e4fd0f52ba,k10,Perineural invasion by well differentiated adenocarcinoma in prostate
+154,8b63825c39d7c59526dc9e0bfcbf9cdc,random5,Liver with tuberculoid granuloma and fatty change
+154,8b63825c39d7c59526dc9e0bfcbf9cdc,k3,Lymph nodes with nodular sclerosing Hodgkin’s disease
+154,8b63825c39d7c59526dc9e0bfcbf9cdc,k10,Lymph nodes with nodular sclerosing Hodgkin lymphoma.
+155,01b7e6eb261fc8902d0dd9bcf87f753d,random5,Lymphoblastic lymphoma in skin
+155,01b7e6eb261fc8902d0dd9bcf87f753d,k3,Primary biliary cirrhosis
+155,01b7e6eb261fc8902d0dd9bcf87f753d,k10,Hepatitis C virus infection of the liver
+156,2a561337bbfb915723225a96f97b33d8,random5,no
+156,2a561337bbfb915723225a96f97b33d8,k3,no
+156,2a561337bbfb915723225a96f97b33d8,k10,no
+157,bff3a3421b421e12fd7e1a132814829e,random5,Dissected aneurysm
+157,bff3a3421b421e12fd7e1a132814829e,k3,Myocardial infarction with repaired septal rupture
+157,bff3a3421b421e12fd7e1a132814829e,k10,Brain lesion
+158,63b805b13b965b33adabdacb590df753,random5,no
+158,63b805b13b965b33adabdacb590df753,k3,no
+158,63b805b13b965b33adabdacb590df753,k10,no
+159,ca440d604ae476fea08bd9c717acaaf6,random5,no
+159,ca440d604ae476fea08bd9c717acaaf6,k3,no
+159,ca440d604ae476fea08bd9c717acaaf6,k10,no
+160,a10cfddd2dd5edd1d59d9c550cbe6b69,random5,Oral cavity
+160,a10cfddd2dd5edd1d59d9c550cbe6b69,k3,Oral region
+160,a10cfddd2dd5edd1d59d9c550cbe6b69,k10,Oral lymph nodes
+161,c15a3ebbc852e9a1a6746bed42066c76,random5,no
+161,c15a3ebbc852e9a1a6746bed42066c76,k3,no
+161,c15a3ebbc852e9a1a6746bed42066c76,k10,no
+162,55aeac449c6190c0d81c60d52db98564,random5,Newborn with skin lesions and possible endocrine involvement
+162,55aeac449c6190c0d81c60d52db98564,k3,"Conjoined twins, cephalothoracopagus janiceps"
+162,55aeac449c6190c0d81c60d52db98564,k10,Conjoined twins cephalothoracopagus janiceps
+163,de4d9fdc805c4bb6279fb3e30aa1c33a,random5,Mitral valve section
+163,de4d9fdc805c4bb6279fb3e30aa1c33a,k3,thymus
+163,de4d9fdc805c4bb6279fb3e30aa1c33a,k10,thymus
+164,7ef6816e464ee88fc4e0a086438a667b,random5,Lesion with ecchymosis
+164,7ef6816e464ee88fc4e0a086438a667b,k3,Squamous cell carcinoma ulcerative lesion
+164,7ef6816e464ee88fc4e0a086438a667b,k10,Hemorrhagic lesion in larynx
+165,c16f307fee17a6267f64274ee4ef521d,random5,no
+165,c16f307fee17a6267f64274ee4ef521d,k3,no
+165,c16f307fee17a6267f64274ee4ef521d,k10,no
+166,e146da623f4165827523c1142eb32528,random5,no
+166,e146da623f4165827523c1142eb32528,k3,no
+166,e146da623f4165827523c1142eb32528,k10,no
+167,e1e9691045ee47efa3a2ba7469048d3f,random5,no
+167,e1e9691045ee47efa3a2ba7469048d3f,k3,yes
+167,e1e9691045ee47efa3a2ba7469048d3f,k10,no
+168,a10cfddd2dd5edd1d59d9c550cbe6b69,random5,no
+168,a10cfddd2dd5edd1d59d9c550cbe6b69,k3,no
+168,a10cfddd2dd5edd1d59d9c550cbe6b69,k10,no
+169,0bbe5d1b44d9a9b8d162a8c71446e8e5,random5,no
+169,0bbe5d1b44d9a9b8d162a8c71446e8e5,k3,no
+169,0bbe5d1b44d9a9b8d162a8c71446e8e5,k10,no
+170,9a9bc432403113be2354c4d76f09c70f,random5,Yellow lesion in spleen
+170,9a9bc432403113be2354c4d76f09c70f,k3,Prostate hyperplasia
+170,9a9bc432403113be2354c4d76f09c70f,k10,Prostate hyperplasia
+171,3d36d24326ce6092a0f1ae78d08b66b8,random5,Inflamed tissue with central lumen
+171,3d36d24326ce6092a0f1ae78d08b66b8,k3,"Lesion in oral cavity, hypopharynx with inflammation and necrosis"
+171,3d36d24326ce6092a0f1ae78d08b66b8,k10,Tumor in oral cavity
+172,4e687d9253c4c9934f6c4ae8f1753059,random5,Not specified in description.
+172,4e687d9253c4c9934f6c4ae8f1753059,k3,Not specified in description.
+172,4e687d9253c4c9934f6c4ae8f1753059,k10,Necrotic tissue
+173,217ab0b1933a99ab7e91fce72cc2474f,random5,Inflammatory tissue
+173,217ab0b1933a99ab7e91fce72cc2474f,k3,Not described.
+173,217ab0b1933a99ab7e91fce72cc2474f,k10,Not described.
+174,70200231752e3611993885e4a8e76054,random5,No specific mention of what remains within the metaplastic mucosa.
+174,70200231752e3611993885e4a8e76054,k3,No specific remaining structures mentioned.
+174,70200231752e3611993885e4a8e76054,k10,Collapsed varices and polypoid hemorrhage sites
+175,2f72e30d4fe4cd2bd8df65b34d250bce,random5,no
+175,2f72e30d4fe4cd2bd8df65b34d250bce,k3,no
+175,2f72e30d4fe4cd2bd8df65b34d250bce,k10,yes
+176,4a8e4c09f626938259e3373bf0b79a6b,random5,no
+176,4a8e4c09f626938259e3373bf0b79a6b,k3,no
+176,4a8e4c09f626938259e3373bf0b79a6b,k10,no
+177,06ad7d4334690d9b672d1889499fec3c,random5,Squamous metaplasia
+177,06ad7d4334690d9b672d1889499fec3c,k3,diverticulum
+177,06ad7d4334690d9b672d1889499fec3c,k10,diverticulum
+178,dd78a5e618bb3b8117f222bfc58043a4,random5,Tumor and necrotic lesion in hepatobiliary system
+178,dd78a5e618bb3b8117f222bfc58043a4,k3,Benign prostatic hyperplasia
+178,dd78a5e618bb3b8117f222bfc58043a4,k10,Renal cell carcinoma with hemorrhage
+179,8b63825c39d7c59526dc9e0bfcbf9cdc,random5,no
+179,8b63825c39d7c59526dc9e0bfcbf9cdc,k3,no
+179,8b63825c39d7c59526dc9e0bfcbf9cdc,k10,no
+180,391e20d85ecf20a1ca3991107ba1f712,random5,yes
+180,391e20d85ecf20a1ca3991107ba1f712,k3,yes
+180,391e20d85ecf20a1ca3991107ba1f712,k10,yes
+181,c27ed21d546545447f351dee75662cad,random5,Antiglomerular basement membrane IgG
+181,c27ed21d546545447f351dee75662cad,k3,Not specified in description.
+181,c27ed21d546545447f351dee75662cad,k10,Not mentioned in description.
+182,4f3c0f2078eabd652c4cf982475f2aba,random5,no
+182,4f3c0f2078eabd652c4cf982475f2aba,k3,no
+182,4f3c0f2078eabd652c4cf982475f2aba,k10,no
+183,4121b19648c87822f7e91260441eb18c,random5,Sarcoidosis involving kidney with stripped capsule lesion
+183,4121b19648c87822f7e91260441eb18c,k3,Kidney affected by cytomegalovirus with intranuclear inclusions.
+183,4121b19648c87822f7e91260441eb18c,k10,Sarcoidosis in respiratory system
+184,219eda7367eb96c30039b4282e4eb3d3,random5,no
+184,219eda7367eb96c30039b4282e4eb3d3,k3,no
+184,219eda7367eb96c30039b4282e4eb3d3,k10,no
+185,ca440d604ae476fea08bd9c717acaaf6,random5,Abnormal coronary artery ostia location
+185,ca440d604ae476fea08bd9c717acaaf6,k3,Follicular adenoma
+185,ca440d604ae476fea08bd9c717acaaf6,k10,Follicular adenoma
+186,840774f4faa69356c89e1e394b23053f,random5,no
+186,840774f4faa69356c89e1e394b23053f,k3,no
+186,840774f4faa69356c89e1e394b23053f,k10,no
+187,6dc3b0d10d0affae57e59ced37b934f8,random5,no
+187,6dc3b0d10d0affae57e59ced37b934f8,k3,no
+187,6dc3b0d10d0affae57e59ced37b934f8,k10,no
+188,50d8ba73f2d7338bc757b04d489960e3,random5,no
+188,50d8ba73f2d7338bc757b04d489960e3,k3,no
+188,50d8ba73f2d7338bc757b04d489960e3,k10,no
+189,19b16fff0d47ae37d80021ffba257ff5,random5,Liver lesions and structural changes
+189,19b16fff0d47ae37d80021ffba257ff5,k3,Cirrhosis
+189,19b16fff0d47ae37d80021ffba257ff5,k10,Cirrhosis due to alpha-1 antitrypsin deficiency
+190,c56757e2f0bb4e5967f1d0866abc2091,random5,Talc reaction in pleura with sclerosing emphysema due to alpha-1 antitrypsin deficiency.
+190,c56757e2f0bb4e5967f1d0866abc2091,k3,Monocyte in coronary artery intima
+190,c56757e2f0bb4e5967f1d0866abc2091,k10,Monocyte in coronary artery intima
+191,5afe680546392aa6104b33f4b94a2d92,random5,Adrenal gland cut surface
+191,5afe680546392aa6104b33f4b94a2d92,k3,Not specified in description.
+191,5afe680546392aa6104b33f4b94a2d92,k10,Cut surface shows matting and focal necrosis.
+192,dd78a5e618bb3b8117f222bfc58043a4,random5,Tumor and necrotic lesion in hepatobiliary system
+192,dd78a5e618bb3b8117f222bfc58043a4,k3,Benign prostatic hyperplasia
+192,dd78a5e618bb3b8117f222bfc58043a4,k10,Renal cell carcinoma with hemorrhage
+193,77135a2c8501535df1b876d3618e1c9f,random5,no
+193,77135a2c8501535df1b876d3618e1c9f,k3,no
+193,77135a2c8501535df1b876d3618e1c9f,k10,no
+194,a89806bfb49f0508ca468cc345485454,random5,no
+194,a89806bfb49f0508ca468cc345485454,k3,yes
+194,a89806bfb49f0508ca468cc345485454,k10,yes
+195,c15a3ebbc852e9a1a6746bed42066c76,random5,Normal cardiovascular structures
+195,c15a3ebbc852e9a1a6746bed42066c76,k3,Anomalous left coronary artery from pulmonary artery
+195,c15a3ebbc852e9a1a6746bed42066c76,k10,Anomalous left coronary artery from pulmonary artery
+196,69e38421d5d3cff51c2b338b73aa6987,random5,no
+196,69e38421d5d3cff51c2b338b73aa6987,k3,no
+196,69e38421d5d3cff51c2b338b73aa6987,k10,no
+197,553807928885bd1ed9a0d3330e155379,random5,no
+197,553807928885bd1ed9a0d3330e155379,k3,no
+197,553807928885bd1ed9a0d3330e155379,k10,no
+198,bf8cdeae1866d0e47edbcd42e6527373,random5,no
+198,bf8cdeae1866d0e47edbcd42e6527373,k3,yes
+198,bf8cdeae1866d0e47edbcd42e6527373,k10,no
+199,0bbe5d1b44d9a9b8d162a8c71446e8e5,random5,Buerger's disease lesion
+199,0bbe5d1b44d9a9b8d162a8c71446e8e5,k3,Penile ulcers consistent with probable herpes
+199,0bbe5d1b44d9a9b8d162a8c71446e8e5,k10,Gangrene of the penis
+200,756af477c9167a387e5df0aa4b73cb6a,random5,no
+200,756af477c9167a387e5df0aa4b73cb6a,k3,no
+200,756af477c9167a387e5df0aa4b73cb6a,k10,no
+201,42dab668906f5b20a12871d268b41c9a,random5,Adrenal gland specimen with filament-like structure
+201,42dab668906f5b20a12871d268b41c9a,k3,fibrous material
+201,42dab668906f5b20a12871d268b41c9a,k10,Cotton-like substance in fixed tissue with brownish liquid
+202,7e079c2e3fa8896207a53645ed63d909,random5,Rheumatoid arthritis
+202,7e079c2e3fa8896207a53645ed63d909,k3,Hands with acrocyanosis
+202,7e079c2e3fa8896207a53645ed63d909,k10,Rheumatoid arthritis in hands and feet
+203,42dab668906f5b20a12871d268b41c9a,random5,no
+203,42dab668906f5b20a12871d268b41c9a,k3,no
+203,42dab668906f5b20a12871d268b41c9a,k10,no
+204,99ede7728f76895ec4bbf2e358aa8dd8,random5,no
+204,99ede7728f76895ec4bbf2e358aa8dd8,k3,no
+204,99ede7728f76895ec4bbf2e358aa8dd8,k10,no
+205,71868fe2da8cf3c246ba14739448ad4d,random5,Hemochromatosis of the endocrine system
+205,71868fe2da8cf3c246ba14739448ad4d,k3,"Prostate adenocarcinoma with hyperplasia, bladder granular masses, no larynx/hypopharynx involvement."
+205,71868fe2da8cf3c246ba14739448ad4d,k10,Hemorrhagic lesion in larynx
+206,ba657e32641dc423f386d0dc601e82e1,random5,Dental structures and surrounding bone in oral cavity
+206,ba657e32641dc423f386d0dc601e82e1,k3,Dens invaginatus in oral region
+206,ba657e32641dc423f386d0dc601e82e1,k10,Dens invaginatus
+207,ecb3688aa86c976b1ac60b4726415775,random5,no
+207,ecb3688aa86c976b1ac60b4726415775,k3,no
+207,ecb3688aa86c976b1ac60b4726415775,k10,no
+208,4c7231dffff693928c0fdc91fcf7cefc,random5,Tumor cells with pseudorosettes and lymphocyte-like cells
+208,4c7231dffff693928c0fdc91fcf7cefc,k3,Necrotizing granulomas
+208,4c7231dffff693928c0fdc91fcf7cefc,k10,Necrotizing granulomas
+209,a10cfddd2dd5edd1d59d9c550cbe6b69,random5,no
+209,a10cfddd2dd5edd1d59d9c550cbe6b69,k3,no
+209,a10cfddd2dd5edd1d59d9c550cbe6b69,k10,no
+210,c4a8b28d543cd8c4ff330da8f998fd96,random5,no
+210,c4a8b28d543cd8c4ff330da8f998fd96,k3,no
+210,c4a8b28d543cd8c4ff330da8f998fd96,k10,no
+211,4cdbe2e06c62a81007e65b93f1b5c233,random5,no
+211,4cdbe2e06c62a81007e65b93f1b5c233,k3,no
+211,4cdbe2e06c62a81007e65b93f1b5c233,k10,no
+212,7a340fbde52915d911e895e1381ba706,random5,"Thermal burn, tissue damage, inflammatory changes"
+212,7a340fbde52915d911e895e1381ba706,k3,Varices
+212,7a340fbde52915d911e895e1381ba706,k10,Varices
+213,94926d34aa2d863a57b332dfa8ccb559,random5,yes
+213,94926d34aa2d863a57b332dfa8ccb559,k3,yes
+213,94926d34aa2d863a57b332dfa8ccb559,k10,yes
+214,2a561337bbfb915723225a96f97b33d8,random5,no
+214,2a561337bbfb915723225a96f97b33d8,k3,no
+214,2a561337bbfb915723225a96f97b33d8,k10,no
+215,c15a3ebbc852e9a1a6746bed42066c76,random5,yes
+215,c15a3ebbc852e9a1a6746bed42066c76,k3,yes
+215,c15a3ebbc852e9a1a6746bed42066c76,k10,yes
+216,d2415fb1f0e306666e04bf26124d30f8,random5,Wilms tumor
+216,d2415fb1f0e306666e04bf26124d30f8,k3,Wilms tumor with tightly packed blue cells is consistent with Wilms tumor.
+216,d2415fb1f0e306666e04bf26124d30f8,k10,Wilms tumor with tightly packed blue cells is consistent with Wilms tumor.
+217,651d86ef338e569576101859906b3cf1,random5,no
+217,651d86ef338e569576101859906b3cf1,k3,no
+217,651d86ef338e569576101859906b3cf1,k10,no
+218,6ae4126d1f53ec6a5b08f64ad83bdabc,random5,no
+218,6ae4126d1f53ec6a5b08f64ad83bdabc,k3,no
+218,6ae4126d1f53ec6a5b08f64ad83bdabc,k10,no
+219,fe2c60ff70f36c67b3d150a091b2ffcd,random5,yes
+219,fe2c60ff70f36c67b3d150a091b2ffcd,k3,yes
+219,fe2c60ff70f36c67b3d150a091b2ffcd,k10,yes
+220,858c932d1a9f138d80ee1839834013b3,random5,no
+220,858c932d1a9f138d80ee1839834013b3,k3,no
+220,858c932d1a9f138d80ee1839834013b3,k10,no
+221,651d86ef338e569576101859906b3cf1,random5,"Not applicable — description is of lung tissue, not coronary artery."
+221,651d86ef338e569576101859906b3cf1,k3,Core of the plaque
+221,651d86ef338e569576101859906b3cf1,k10,Core of the plaque
+222,49e55b83a61496240c72592363252179,random5,gall stones
+222,49e55b83a61496240c72592363252179,k3,Hassall’s corpuscle
+222,49e55b83a61496240c72592363252179,k10,lymphoid follicles
+223,4e687d9253c4c9934f6c4ae8f1753059,random5,Not described.
+223,4e687d9253c4c9934f6c4ae8f1753059,k3,Not described.
+223,4e687d9253c4c9934f6c4ae8f1753059,k10,Not described.
+224,687479058dde96d103ae66554284153c,random5,no
+224,687479058dde96d103ae66554284153c,k3,no
+224,687479058dde96d103ae66554284153c,k10,no
+225,9b3e8af68ddd9b39867ba1732b985b25,random5,birthplace not specified
+225,9b3e8af68ddd9b39867ba1732b985b25,k3,torso
+225,9b3e8af68ddd9b39867ba1732b985b25,k10,skin
+226,140b7e0aef18a6ce2c147c821cbb7c00,random5,lung
+226,140b7e0aef18a6ce2c147c821cbb7c00,k3,heart
+226,140b7e0aef18a6ce2c147c821cbb7c00,k10,Sacrococcygeal region
+227,7bdbfddd313f9b1903fd5286fa66ee5d,random5,aspirate
+227,7bdbfddd313f9b1903fd5286fa66ee5d,k3,Skin
+227,7bdbfddd313f9b1903fd5286fa66ee5d,k10,Gastrointestinal system
+228,b26646ad3a2a92ce296ddaa150128ce7,random5,no
+228,b26646ad3a2a92ce296ddaa150128ce7,k3,no
+228,b26646ad3a2a92ce296ddaa150128ce7,k10,no
+229,7a340fbde52915d911e895e1381ba706,random5,no
+229,7a340fbde52915d911e895e1381ba706,k3,yes
+229,7a340fbde52915d911e895e1381ba706,k10,yes
+230,4e6421842b17d099f18a50046dc7f0b8,random5,no
+230,4e6421842b17d099f18a50046dc7f0b8,k3,no
+230,4e6421842b17d099f18a50046dc7f0b8,k10,no
+231,01b7e6eb261fc8902d0dd9bcf87f753d,random5,no
+231,01b7e6eb261fc8902d0dd9bcf87f753d,k3,no
+231,01b7e6eb261fc8902d0dd9bcf87f753d,k10,no
+232,e1e9691045ee47efa3a2ba7469048d3f,random5,Brown-stained cells
+232,e1e9691045ee47efa3a2ba7469048d3f,k3,HBV antigen in hepatobiliary tissue
+232,e1e9691045ee47efa3a2ba7469048d3f,k10,Brown-stained cells in nervous system tissue
+233,140b7e0aef18a6ce2c147c821cbb7c00,random5,yes
+233,140b7e0aef18a6ce2c147c821cbb7c00,k3,yes
+233,140b7e0aef18a6ce2c147c821cbb7c00,k10,yes
+234,e4bfc5695bfacf020e98bc88e413eb6d,random5,no
+234,e4bfc5695bfacf020e98bc88e413eb6d,k3,no
+234,e4bfc5695bfacf020e98bc88e413eb6d,k10,no
+235,9cb132bbf153b429ab702a2e7c685ad8,random5,no
+235,9cb132bbf153b429ab702a2e7c685ad8,k3,no
+235,9cb132bbf153b429ab702a2e7c685ad8,k10,no
+236,702f5c7fa6dd54050d0eda6b870f2a0b,random5,Ascites
+236,702f5c7fa6dd54050d0eda6b870f2a0b,k3,Peripheral cemento-ossifying fibroma
+236,702f5c7fa6dd54050d0eda6b870f2a0b,k10,Oral lesion with cellular and necrotic tissue
+237,b41ecaf2703c12b76c3ad01c547d560f,random5,no
+237,b41ecaf2703c12b76c3ad01c547d560f,k3,no
+237,b41ecaf2703c12b76c3ad01c547d560f,k10,no
+238,9b2cba54286a769b49e847a262b2888f,random5,no
+238,9b2cba54286a769b49e847a262b2888f,k3,no
+238,9b2cba54286a769b49e847a262b2888f,k10,no
+239,0364a014bb50b6ff99682aefa031115a,random5,Hematologic pathology with tissue architecture features
+239,0364a014bb50b6ff99682aefa031115a,k3,Brain with herpes encephalitis and intranuclear inclusion bodies.
+239,0364a014bb50b6ff99682aefa031115a,k10,Brain with herpes encephalitis and inclusion bodies
+240,bfb7dc6b5a934ec0c4dfc394a4f594d6,random5,Bone destruction and exposed marrow
+240,bfb7dc6b5a934ec0c4dfc394a4f594d6,k3,Bone marrow and cortical bone
+240,bfb7dc6b5a934ec0c4dfc394a4f594d6,k10,Metastatic breast lesions in joints
+241,d75125e456c405107e11cded6d68d498,random5,no
+241,d75125e456c405107e11cded6d68d498,k3,yes
+241,d75125e456c405107e11cded6d68d498,k10,yes
+242,83ea68ca1d1919ad99a7726895930083,random5,liver
+242,83ea68ca1d1919ad99a7726895930083,k3,"heart, free wall"
+242,83ea68ca1d1919ad99a7726895930083,k10,free wall
+243,843f28bd882ab48852825ed975f5cb4d,random5,no
+243,843f28bd882ab48852825ed975f5cb4d,k3,no
+243,843f28bd882ab48852825ed975f5cb4d,k10,no
+244,29ce883dcbaff8bad284a72befe9e16f,random5,Sebaceous cyst
+244,29ce883dcbaff8bad284a72befe9e16f,k3,Fibrous meningioma on right petrous bone
+244,29ce883dcbaff8bad284a72befe9e16f,k10,Fibrous meningioma on right petrous bone
+245,ae30c9b16f9521be9f01b26d442c41dc,random5,"Peritoneal carcinomatosis with implants on uterine and ovarian serosal surfaces, adenocarcinoma."
+245,ae30c9b16f9521be9f01b26d442c41dc,k3,Medulloblastoma
+245,ae30c9b16f9521be9f01b26d442c41dc,k10,"Brain tumor, medulloblastoma"
+246,83ea68ca1d1919ad99a7726895930083,random5,no
+246,83ea68ca1d1919ad99a7726895930083,k3,no
+246,83ea68ca1d1919ad99a7726895930083,k10,no
+247,ea6e6788137c43483a77e096cd5411c5,random5,Prostatic adenocarcinoma with perineural invasion
+247,ea6e6788137c43483a77e096cd5411c5,k3,Plasma cell abnormality in bone marrow aspirate
+247,ea6e6788137c43483a77e096cd5411c5,k10,Leukemic cells
+248,b75396b29296dedc1a35c9e32453bcfc,random5,no
+248,b75396b29296dedc1a35c9e32453bcfc,k3,no
+248,b75396b29296dedc1a35c9e32453bcfc,k10,no
+249,0e2727d8c525f9dbea9ef00c5999d09b,random5,Hydatidiform mole
+249,0e2727d8c525f9dbea9ef00c5999d09b,k3,intracerebral hemorrhage
+249,0e2727d8c525f9dbea9ef00c5999d09b,k10,Squamous cell carcinoma with ulcerated mass in maxillary sinus
+250,4f6aa4fb3da1fb2abbe475c4f0181f16,random5,Megakaryocytes in ITP
+250,4f6aa4fb3da1fb2abbe475c4f0181f16,k3,Granuloma in lymph node associated with sarcoidosis
+250,4f6aa4fb3da1fb2abbe475c4f0181f16,k10,"Granuloma in lymph node, consistent with sarcoidosis"
+251,2ba940ece7ff4ea9b950295dea7d3f7a,random5,no
+251,2ba940ece7ff4ea9b950295dea7d3f7a,k3,no
+251,2ba940ece7ff4ea9b950295dea7d3f7a,k10,no
+252,4e687d9253c4c9934f6c4ae8f1753059,random5,no
+252,4e687d9253c4c9934f6c4ae8f1753059,k3,no
+252,4e687d9253c4c9934f6c4ae8f1753059,k10,no
+253,28f32088a5fd042f014db35f72dd78b3,random5,Yes
+253,28f32088a5fd042f014db35f72dd78b3,k3,Yes
+253,28f32088a5fd042f014db35f72dd78b3,k10,Yes
+254,a9f55a5bcee01fc1d9fe673f4a68cac0,random5,no
+254,a9f55a5bcee01fc1d9fe673f4a68cac0,k3,no
+254,a9f55a5bcee01fc1d9fe673f4a68cac0,k10,no
+255,c8057e359de3e6dcd5cb33d05c86e4b6,random5,Acute myelogenous leukemia in skin with necrosis and cellular infiltration
+255,c8057e359de3e6dcd5cb33d05c86e4b6,k3,Pituitary infarct
+255,c8057e359de3e6dcd5cb33d05c86e4b6,k10,Infarct or pancreatic fat necrosis
+256,7e079c2e3fa8896207a53645ed63d909,random5,yes
+256,7e079c2e3fa8896207a53645ed63d909,k3,no
+256,7e079c2e3fa8896207a53645ed63d909,k10,yes
+257,ecb3688aa86c976b1ac60b4726415775,random5,Brain abscess
+257,ecb3688aa86c976b1ac60b4726415775,k3,Fibrous meningioma on right petrous bone
+257,ecb3688aa86c976b1ac60b4726415775,k10,Fibrous meningioma
+258,d0162b3789196139201b6fd1b5e8bfc4,random5,no
+258,d0162b3789196139201b6fd1b5e8bfc4,k3,no
+258,d0162b3789196139201b6fd1b5e8bfc4,k10,no
+259,9b2cba54286a769b49e847a262b2888f,random5,Normal appendix tissue
+259,9b2cba54286a769b49e847a262b2888f,k3,Endocrine atrophy due to corticoid therapy
+259,9b2cba54286a769b49e847a262b2888f,k10,"Lymphoma, likely lymphoblastic, in skin"
+260,b2aa88ae80c3363c67a0e34fc0226e13,random5,retroperitoneal
+260,b2aa88ae80c3363c67a0e34fc0226e13,k3,uterus
+260,b2aa88ae80c3363c67a0e34fc0226e13,k10,female reproductive system
+261,9bfeb483a7c8e0c889fa7583790b1e16,random5,yes
+261,9bfeb483a7c8e0c889fa7583790b1e16,k3,yes
+261,9bfeb483a7c8e0c889fa7583790b1e16,k10,yes
+262,9cb132bbf153b429ab702a2e7c685ad8,random5,no
+262,9cb132bbf153b429ab702a2e7c685ad8,k3,no
+262,9cb132bbf153b429ab702a2e7c685ad8,k10,no
+263,19b16fff0d47ae37d80021ffba257ff5,random5,no
+263,19b16fff0d47ae37d80021ffba257ff5,k3,no
+263,19b16fff0d47ae37d80021ffba257ff5,k10,no
+264,e6012b91a0d427129b30d36eb547336f,random5,no
+264,e6012b91a0d427129b30d36eb547336f,k3,no
+264,e6012b91a0d427129b30d36eb547336f,k10,no
+265,99ede7728f76895ec4bbf2e358aa8dd8,random5,Gastric ulcer
+265,99ede7728f76895ec4bbf2e358aa8dd8,k3,Large ulcerative lesion in stomach and esophagus
+265,99ede7728f76895ec4bbf2e358aa8dd8,k10,Gastrointestinal ulcer
+266,2f72e30d4fe4cd2bd8df65b34d250bce,random5,Joint lesion
+266,2f72e30d4fe4cd2bd8df65b34d250bce,k3,surface lesion capsule stripped
+266,2f72e30d4fe4cd2bd8df65b34d250bce,k10,Anencephaly
+267,d477c711c411ecd67c3e706ede31b32c,random5,yes
+267,d477c711c411ecd67c3e706ede31b32c,k3,no
+267,d477c711c411ecd67c3e706ede31b32c,k10,yes
+268,01b7e6eb261fc8902d0dd9bcf87f753d,random5,Lymphoblastic lymphoma in skin
+268,01b7e6eb261fc8902d0dd9bcf87f753d,k3,Primary biliary cirrhosis
+268,01b7e6eb261fc8902d0dd9bcf87f753d,k10,Hepatitis C virus infection of the liver
+269,6bac70e02fd327ebbec0f47ac332526f,random5,Barrett’s esophagus with mucosal changes
+269,6bac70e02fd327ebbec0f47ac332526f,k3,Amyloidosis of the heart
+269,6bac70e02fd327ebbec0f47ac332526f,k10,Amyloidosis in the heart
+270,50d8ba73f2d7338bc757b04d489960e3,random5,no
+270,50d8ba73f2d7338bc757b04d489960e3,k3,no
+270,50d8ba73f2d7338bc757b04d489960e3,k10,no
+271,858c932d1a9f138d80ee1839834013b3,random5,no
+271,858c932d1a9f138d80ee1839834013b3,k3,no
+271,858c932d1a9f138d80ee1839834013b3,k10,no
+272,7e079c2e3fa8896207a53645ed63d909,random5,Skin and joint lesions with deformities
+272,7e079c2e3fa8896207a53645ed63d909,k3,Acrocyanosis
+272,7e079c2e3fa8896207a53645ed63d909,k10,Rheumatoid arthritis
+273,146fca4beb1620b710c7b6389ac0b5b3,random5,yes
+273,146fca4beb1620b710c7b6389ac0b5b3,k3,yes
+273,146fca4beb1620b710c7b6389ac0b5b3,k10,yes
+274,5fba07ee3a4036b98b99981a672bc208,random5,no
+274,5fba07ee3a4036b98b99981a672bc208,k3,no
+274,5fba07ee3a4036b98b99981a672bc208,k10,no
+275,843f28bd882ab48852825ed975f5cb4d,random5,Liver
+275,843f28bd882ab48852825ed975f5cb4d,k3,endocrine system
+275,843f28bd882ab48852825ed975f5cb4d,k10,endocrine system
+276,50d8ba73f2d7338bc757b04d489960e3,random5,"Not applicable — description is about breast tumor, not long bone."
+276,50d8ba73f2d7338bc757b04d489960e3,k3,"Not applicable — description is about thyroid gland, not long bone."
+276,50d8ba73f2d7338bc757b04d489960e3,k10,"Not applicable — description is about thyroid gland, not long bone."
+277,bff3a3421b421e12fd7e1a132814829e,random5,no
+277,bff3a3421b421e12fd7e1a132814829e,k3,no
+277,bff3a3421b421e12fd7e1a132814829e,k10,no
+278,c4a8b28d543cd8c4ff330da8f998fd96,random5,Alveolar collapse and dilation with hyaline membranes
+278,c4a8b28d543cd8c4ff330da8f998fd96,k3,Not described in the image.
+278,c4a8b28d543cd8c4ff330da8f998fd96,k10,Not described.
+279,233e4d3316756b6c9e775f578c259d94,random5,Leiomyomas
+279,233e4d3316756b6c9e775f578c259d94,k3,Encephalomalasia
+279,233e4d3316756b6c9e775f578c259d94,k10,Necrosis and demyelination
+280,5f91a85eedb5f1f29af4ca6e43f12b60,random5,No
+280,5f91a85eedb5f1f29af4ca6e43f12b60,k3,No
+280,5f91a85eedb5f1f29af4ca6e43f12b60,k10,no
+281,ba657e32641dc423f386d0dc601e82e1,random5,Dental structures and surrounding bone
+281,ba657e32641dc423f386d0dc601e82e1,k3,dens invaginatus
+281,ba657e32641dc423f386d0dc601e82e1,k10,Dens invaginatus
+282,c16f307fee17a6267f64274ee4ef521d,random5,Necrotic ulcer on great toe
+282,c16f307fee17a6267f64274ee4ef521d,k3,"Gangrene, measuring device"
+282,c16f307fee17a6267f64274ee4ef521d,k10,"Gangrene, necrotic lesion, measuring device"
+283,1b275d7c3d2e0bf0f2cead12fb395b42,random5,Congestion and early ischemic necrosis
+283,1b275d7c3d2e0bf0f2cead12fb395b42,k3,Resolving acute rejection in liver
+283,1b275d7c3d2e0bf0f2cead12fb395b42,k10,"Inflammatory infiltrates, architectural disruption"
+284,9a9bc432403113be2354c4d76f09c70f,random5,no
+284,9a9bc432403113be2354c4d76f09c70f,k3,no
+284,9a9bc432403113be2354c4d76f09c70f,k10,no
+285,19b16fff0d47ae37d80021ffba257ff5,random5,Liver with lesions and structural changes
+285,19b16fff0d47ae37d80021ffba257ff5,k3,Cirrhosis of the liver
+285,19b16fff0d47ae37d80021ffba257ff5,k10,Liver with cirrhosis due to alpha-1 antitrypsin deficiency
+286,a9f55a5bcee01fc1d9fe673f4a68cac0,random5,Ischemic bowel
+286,a9f55a5bcee01fc1d9fe673f4a68cac0,k3,Collapsed vertebral bodies due to rheumatoid arthritis
+286,a9f55a5bcee01fc1d9fe673f4a68cac0,k10,vertebral body destruction due to rheumatoid arthritis
+287,0bbe5d1b44d9a9b8d162a8c71446e8e5,random5,Lesion with central opening
+287,0bbe5d1b44d9a9b8d162a8c71446e8e5,k3,"Ulcers on glans, consistent with probable herpes."
+287,0bbe5d1b44d9a9b8d162a8c71446e8e5,k10,gangrenous lesion on glans
+288,3cff10d273d5d1fbef8df5e1113a4141,random5,no
+288,3cff10d273d5d1fbef8df5e1113a4141,k3,no
+288,3cff10d273d5d1fbef8df5e1113a4141,k10,no
+289,19b16fff0d47ae37d80021ffba257ff5,random5,no
+289,19b16fff0d47ae37d80021ffba257ff5,k3,no
+289,19b16fff0d47ae37d80021ffba257ff5,k10,no
+290,9a771f5feebe4fe4965ce1bd71a51a60,random5,no
+290,9a771f5feebe4fe4965ce1bd71a51a60,k3,no
+290,9a771f5feebe4fe4965ce1bd71a51a60,k10,no
+291,aa0594793d80c9dd8787e16e497cd56a,random5,Pancreatic fat necrosis
+291,aa0594793d80c9dd8787e16e497cd56a,k3,Left ventricular hypertrophy
+291,aa0594793d80c9dd8787e16e497cd56a,k10,Left ventricular hypertrophy with central cavity
+292,9578f8a0877d9e218f9f6d607aedb16d,random5,no
+292,9578f8a0877d9e218f9f6d607aedb16d,k3,no
+292,9578f8a0877d9e218f9f6d607aedb16d,k10,no
+293,0e2727d8c525f9dbea9ef00c5999d09b,random5,yes
+293,0e2727d8c525f9dbea9ef00c5999d09b,k3,no
+293,0e2727d8c525f9dbea9ef00c5999d09b,k10,no
+294,e6012b91a0d427129b30d36eb547336f,random5,no
+294,e6012b91a0d427129b30d36eb547336f,k3,yes
+294,e6012b91a0d427129b30d36eb547336f,k10,yes
+295,fe2c60ff70f36c67b3d150a091b2ffcd,random5,no
+295,fe2c60ff70f36c67b3d150a091b2ffcd,k3,no
+295,fe2c60ff70f36c67b3d150a091b2ffcd,k10,no
+296,2d0874edf3e679f5e4e769e4fd0f52ba,random5,spleen
+296,2d0874edf3e679f5e4e769e4fd0f52ba,k3,breast
+296,2d0874edf3e679f5e4e769e4fd0f52ba,k10,Prostate
+297,99ede7728f76895ec4bbf2e358aa8dd8,random5,Gastric ulcer
+297,99ede7728f76895ec4bbf2e358aa8dd8,k3,Large ulcerative lesion in stomach and esophagus
+297,99ede7728f76895ec4bbf2e358aa8dd8,k10,Gastrointestinal ulcer
+298,a9f55a5bcee01fc1d9fe673f4a68cac0,random5,Ischemic bowel
+298,a9f55a5bcee01fc1d9fe673f4a68cac0,k3,Collapsed vertebral bodies due to rheumatoid arthritis
+298,a9f55a5bcee01fc1d9fe673f4a68cac0,k10,Vertebral body destruction from rheumatoid arthritis
+299,cc48b0131500e8aa56c5a759dfba7580,random5,Recovery of ducts in hepatobiliary system
+299,cc48b0131500e8aa56c5a759dfba7580,k3,Heart tissue with microthrombi in thrombotic thrombocytopenic purpura.
+299,cc48b0131500e8aa56c5a759dfba7580,k10,Heart tissue with microthrombi in thrombotic thrombocytopenic purpura.
+300,a10cfddd2dd5edd1d59d9c550cbe6b69,random5,Leukoplakia in the oral cavity
+300,a10cfddd2dd5edd1d59d9c550cbe6b69,k3,Mucocele in oral region
+300,a10cfddd2dd5edd1d59d9c550cbe6b69,k10,Lymph node caseation necrosis
+301,f3c59eda89dfd1c1027fa6077012617e,random5,no
+301,f3c59eda89dfd1c1027fa6077012617e,k3,no
+301,f3c59eda89dfd1c1027fa6077012617e,k10,no
+302,2d0874edf3e679f5e4e769e4fd0f52ba,random5,no
+302,2d0874edf3e679f5e4e769e4fd0f52ba,k3,no
+302,2d0874edf3e679f5e4e769e4fd0f52ba,k10,no
+303,756af477c9167a387e5df0aa4b73cb6a,random5,no
+303,756af477c9167a387e5df0aa4b73cb6a,k3,no
+303,756af477c9167a387e5df0aa4b73cb6a,k10,no
+304,d2415fb1f0e306666e04bf26124d30f8,random5,yes
+304,d2415fb1f0e306666e04bf26124d30f8,k3,no
+304,d2415fb1f0e306666e04bf26124d30f8,k10,no
+305,94926d34aa2d863a57b332dfa8ccb559,random5,Normal brain cross-section
+305,94926d34aa2d863a57b332dfa8ccb559,k3,No lesion
+305,94926d34aa2d863a57b332dfa8ccb559,k10,No lesion present
+306,50e5858b58fd934d1e84f594e39bccbf,random5,no
+306,50e5858b58fd934d1e84f594e39bccbf,k3,no
+306,50e5858b58fd934d1e84f594e39bccbf,k10,no
+307,8b63825c39d7c59526dc9e0bfcbf9cdc,random5,no
+307,8b63825c39d7c59526dc9e0bfcbf9cdc,k3,yes
+307,8b63825c39d7c59526dc9e0bfcbf9cdc,k10,yes
+308,4f3c0f2078eabd652c4cf982475f2aba,random5,Reddish-brown lesion in kidney
+308,4f3c0f2078eabd652c4cf982475f2aba,k3,Fibrotic scar from healed infarct
+308,4f3c0f2078eabd652c4cf982475f2aba,k10,Healing infarct scar
+309,858c932d1a9f138d80ee1839834013b3,random5,Coarsely nodular gland contains tumor tissue.
+309,858c932d1a9f138d80ee1839834013b3,k3,"Necrotic areas, tumor tissue"
+309,858c932d1a9f138d80ee1839834013b3,k10,Necrotic and hemorrhagic areas
+310,31f8fad2ad88f1482dcf8df166c9e570,random5,Not specified in description.
+310,31f8fad2ad88f1482dcf8df166c9e570,k3,center
+310,31f8fad2ad88f1482dcf8df166c9e570,k10,The cusp's center.
+311,0074556350c38646f9e08908bc2a1688,random5,Liver with cavities and heterogeneous parenchyma
+311,0074556350c38646f9e08908bc2a1688,k3,Darkly pigmented lesions in liver
+311,0074556350c38646f9e08908bc2a1688,k10,Hepatobiliary lesions
+312,843f28bd882ab48852825ed975f5cb4d,random5,no
+312,843f28bd882ab48852825ed975f5cb4d,k3,no
+312,843f28bd882ab48852825ed975f5cb4d,k10,no
+313,fcb260fe043bf3195b943247e6df2c8c,random5,Hematologic lesion with infarct
+313,fcb260fe043bf3195b943247e6df2c8c,k3,Moderate acute rejection in liver
+313,fcb260fe043bf3195b943247e6df2c8c,k10,Moderate acute rejection in liver
+314,f8d0d76fd7a1144ecbe3e1c78f721e20,random5,no
+314,f8d0d76fd7a1144ecbe3e1c78f721e20,k3,yes
+314,f8d0d76fd7a1144ecbe3e1c78f721e20,k10,yes
+315,702f5c7fa6dd54050d0eda6b870f2a0b,random5,Ascites in the abdomen
+315,702f5c7fa6dd54050d0eda6b870f2a0b,k3,Peripheral cemento-ossifying fibroma
+315,702f5c7fa6dd54050d0eda6b870f2a0b,k10,Oral lesion with mixed cellular and necrotic tissue
+316,f3c59eda89dfd1c1027fa6077012617e,random5,Gout in the joints
+316,f3c59eda89dfd1c1027fa6077012617e,k3,Myocardial infarction and fibrosis
+316,f3c59eda89dfd1c1027fa6077012617e,k10,Myocardial infarction
+317,98d5b30a38a67f594d732d580d979595,random5,no
+317,98d5b30a38a67f594d732d580d979595,k3,no
+317,98d5b30a38a67f594d732d580d979595,k10,no
+318,af3d3733dfb5908a835748809b7d1f87,random5,Thyroid
+318,af3d3733dfb5908a835748809b7d1f87,k3,lung
+318,af3d3733dfb5908a835748809b7d1f87,k10,respiratory system
+319,28f32088a5fd042f014db35f72dd78b3,random5,yes
+319,28f32088a5fd042f014db35f72dd78b3,k3,yes
+319,28f32088a5fd042f014db35f72dd78b3,k10,yes
+320,296a79d236e0c9df6a67cd68a054a523,random5,Spleen tissue with chronic congestion due to portal hypertension from cirrhosis and HCV infection.
+320,296a79d236e0c9df6a67cd68a054a523,k3,Malignant lymphoma in endocrine system
+320,296a79d236e0c9df6a67cd68a054a523,k10,Malignant lymphoma in endocrine system
+321,7bdbfddd313f9b1903fd5286fa66ee5d,random5,no
+321,7bdbfddd313f9b1903fd5286fa66ee5d,k3,no
+321,7bdbfddd313f9b1903fd5286fa66ee5d,k10,yes
+322,5d116f135e7da822d489d8207c974c10,random5,no
+322,5d116f135e7da822d489d8207c974c10,k3,yes
+322,5d116f135e7da822d489d8207c974c10,k10,yes
+323,aa0594793d80c9dd8787e16e497cd56a,random5,Pancreatic fat necrosis
+323,aa0594793d80c9dd8787e16e497cd56a,k3,Left ventricular hypertrophy
+323,aa0594793d80c9dd8787e16e497cd56a,k10,Left ventricular hypertrophy with central cavity
+324,8a285ad7ae88325a55a8490b13dbf36d,random5,red punctate lesions
+324,8a285ad7ae88325a55a8490b13dbf36d,k3,red lesions
+324,8a285ad7ae88325a55a8490b13dbf36d,k10,red lesions
+325,2ba940ece7ff4ea9b950295dea7d3f7a,random5,Necrotizing lesion in lymph node due to tuberculosis
+325,2ba940ece7ff4ea9b950295dea7d3f7a,k3,Atherosclerotic lesions
+325,2ba940ece7ff4ea9b950295dea7d3f7a,k10,"Foam cells in aorta, indicative of atherosclerosis."
+326,de4d9fdc805c4bb6279fb3e30aa1c33a,random5,no
+326,de4d9fdc805c4bb6279fb3e30aa1c33a,k3,no
+326,de4d9fdc805c4bb6279fb3e30aa1c33a,k10,yes
+327,31f8fad2ad88f1482dcf8df166c9e570,random5,no
+327,31f8fad2ad88f1482dcf8df166c9e570,k3,no
+327,31f8fad2ad88f1482dcf8df166c9e570,k10,no
+328,7a340fbde52915d911e895e1381ba706,random5,no
+328,7a340fbde52915d911e895e1381ba706,k3,no
+328,7a340fbde52915d911e895e1381ba706,k10,no
+329,843f28bd882ab48852825ed975f5cb4d,random5,Liver tissue with pathological changes
+329,843f28bd882ab48852825ed975f5cb4d,k3,Adrenal metastatic lung carcinoma
+329,843f28bd882ab48852825ed975f5cb4d,k10,Adrenal cortical nodule
+330,9bfeb483a7c8e0c889fa7583790b1e16,random5,Lung
+330,9bfeb483a7c8e0c889fa7583790b1e16,k3,respiratory system
+330,9bfeb483a7c8e0c889fa7583790b1e16,k10,respiratory system
+331,94926d34aa2d863a57b332dfa8ccb559,random5,no
+331,94926d34aa2d863a57b332dfa8ccb559,k3,no
+331,94926d34aa2d863a57b332dfa8ccb559,k10,no
+332,71868fe2da8cf3c246ba14739448ad4d,random5,no
+332,71868fe2da8cf3c246ba14739448ad4d,k3,no
+332,71868fe2da8cf3c246ba14739448ad4d,k10,no
+333,7ad4cd840d3b083e6a81a1b9ed8a8906,random5,no
+333,7ad4cd840d3b083e6a81a1b9ed8a8906,k3,no
+333,7ad4cd840d3b083e6a81a1b9ed8a8906,k10,no
+334,9b2cba54286a769b49e847a262b2888f,random5,appendix
+334,9b2cba54286a769b49e847a262b2888f,k3,endocrine system
+334,9b2cba54286a769b49e847a262b2888f,k10,skin
+335,af3d3733dfb5908a835748809b7d1f87,random5,no
+335,af3d3733dfb5908a835748809b7d1f87,k3,yes
+335,af3d3733dfb5908a835748809b7d1f87,k10,yes
+336,5d116f135e7da822d489d8207c974c10,random5,no
+336,5d116f135e7da822d489d8207c974c10,k3,no
+336,5d116f135e7da822d489d8207c974c10,k10,no
+337,b362990d395c235354c5d331a458e551,random5,no
+337,b362990d395c235354c5d331a458e551,k3,no
+337,b362990d395c235354c5d331a458e551,k10,no
+338,7bdbfddd313f9b1903fd5286fa66ee5d,random5,"Aspirate, crush-smeared"
+338,7bdbfddd313f9b1903fd5286fa66ee5d,k3,Molluscum contagiosum inclusion bodies
+338,7bdbfddd313f9b1903fd5286fa66ee5d,k10,Whipple’s disease
+339,a9f55a5bcee01fc1d9fe673f4a68cac0,random5,no
+339,a9f55a5bcee01fc1d9fe673f4a68cac0,k3,no
+339,a9f55a5bcee01fc1d9fe673f4a68cac0,k10,no
+340,8eadedf8854d37e0f0146a96fe44de33,random5,no
+340,8eadedf8854d37e0f0146a96fe44de33,k3,no
+340,8eadedf8854d37e0f0146a96fe44de33,k10,no
+341,4d84538bbf02477c5832eb437b4c16f4,random5,yes
+341,4d84538bbf02477c5832eb437b4c16f4,k3,yes
+341,4d84538bbf02477c5832eb437b4c16f4,k10,yes
+342,bf8cdeae1866d0e47edbcd42e6527373,random5,no
+342,bf8cdeae1866d0e47edbcd42e6527373,k3,no
+342,bf8cdeae1866d0e47edbcd42e6527373,k10,no
+343,2d0874edf3e679f5e4e769e4fd0f52ba,random5,no
+343,2d0874edf3e679f5e4e769e4fd0f52ba,k3,no
+343,2d0874edf3e679f5e4e769e4fd0f52ba,k10,no
+344,5afe680546392aa6104b33f4b94a2d92,random5,Adrenal gland with severe hemorrhage
+344,5afe680546392aa6104b33f4b94a2d92,k3,Not specified in description.
+344,5afe680546392aa6104b33f4b94a2d92,k10,Malignant lymphoma
+345,a846c2a73cbbf3e663330634c4795b3c,random5,no
+345,a846c2a73cbbf3e663330634c4795b3c,k3,no
+345,a846c2a73cbbf3e663330634c4795b3c,k10,no
+346,f34061ed5ef25bee556c0097f1369d95,random5,Not described.
+346,f34061ed5ef25bee556c0097f1369d95,k3,Not described in the given text.
+346,f34061ed5ef25bee556c0097f1369d95,k10,Not described.
+347,77135a2c8501535df1b876d3618e1c9f,random5,thermal burn affecting the lung
+347,77135a2c8501535df1b876d3618e1c9f,k3,Extensive vascular lesions in cardiovascular system.
+347,77135a2c8501535df1b876d3618e1c9f,k10,Extensive cardiovascular lesions on x-ray postmortem
+348,dca50dd64974f19b4751418588781783,random5,no
+348,dca50dd64974f19b4751418588781783,k3,no
+348,dca50dd64974f19b4751418588781783,k10,no
+349,840774f4faa69356c89e1e394b23053f,random5,no
+349,840774f4faa69356c89e1e394b23053f,k3,no
+349,840774f4faa69356c89e1e394b23053f,k10,no
+350,6bac70e02fd327ebbec0f47ac332526f,random5,no
+350,6bac70e02fd327ebbec0f47ac332526f,k3,yes
+350,6bac70e02fd327ebbec0f47ac332526f,k10,yes
+351,8eadedf8854d37e0f0146a96fe44de33,random5,Hemorrhage from ruptured aneurysm
+351,8eadedf8854d37e0f0146a96fe44de33,k3,Amyloidosis with pituitary hyalin mass
+351,8eadedf8854d37e0f0146a96fe44de33,k10,Amyloidosis in brain with endocrine involvement
+352,f3c59eda89dfd1c1027fa6077012617e,random5,no
+352,f3c59eda89dfd1c1027fa6077012617e,k3,no
+352,f3c59eda89dfd1c1027fa6077012617e,k10,no
+353,4a8e4c09f626938259e3373bf0b79a6b,random5,Infarct
+353,4a8e4c09f626938259e3373bf0b79a6b,k3,Frontal lobe atrophy consistent with Pick’s disease
+353,4a8e4c09f626938259e3373bf0b79a6b,k10,Frontal lobe atrophy consistent with Pick’s disease
+354,4121b19648c87822f7e91260441eb18c,random5,no
+354,4121b19648c87822f7e91260441eb18c,k3,no
+354,4121b19648c87822f7e91260441eb18c,k10,no
+355,eb6233b30c69aadbd95448e37eb99f8d,random5,"Lesion at fingertip, consistent with oral necrotizing sialometaplasia."
+355,eb6233b30c69aadbd95448e37eb99f8d,k3,"Lesion on finger, possibly herpes-related."
+355,eb6233b30c69aadbd95448e37eb99f8d,k10,"hand, lesion, simian crease"
+356,50e5858b58fd934d1e84f594e39bccbf,random5,pharyngeal pouch remnant
+356,50e5858b58fd934d1e84f594e39bccbf,k3,Gastric or esophageal ulcer
+356,50e5858b58fd934d1e84f594e39bccbf,k10,Sacrococcygeal teratoma
+357,2a18ab7b57fcdf4a2f002a84d79a8f67,random5,no
+357,2a18ab7b57fcdf4a2f002a84d79a8f67,k3,no
+357,2a18ab7b57fcdf4a2f002a84d79a8f67,k10,no
+358,71868fe2da8cf3c246ba14739448ad4d,random5,endocrine system
+358,71868fe2da8cf3c246ba14739448ad4d,k3,prostate and bladder
+358,71868fe2da8cf3c246ba14739448ad4d,k10,larynx
+359,d477c711c411ecd67c3e706ede31b32c,random5,lung tissue sample
+359,d477c711c411ecd67c3e706ede31b32c,k3,lung tissue sample
+359,d477c711c411ecd67c3e706ede31b32c,k10,Pathology image of lung tissue with phlebosclerosis.
+360,ea6e6788137c43483a77e096cd5411c5,random5,No
+360,ea6e6788137c43483a77e096cd5411c5,k3,no
+360,ea6e6788137c43483a77e096cd5411c5,k10,no
+361,4c7231dffff693928c0fdc91fcf7cefc,random5,Tumor cells with pseudorosettes and lymphocyte-like cells
+361,4c7231dffff693928c0fdc91fcf7cefc,k3,Necrotizing granulomas
+361,4c7231dffff693928c0fdc91fcf7cefc,k10,Necrotizing granulomas
+362,eb6233b30c69aadbd95448e37eb99f8d,random5,yes
+362,eb6233b30c69aadbd95448e37eb99f8d,k3,yes
+362,eb6233b30c69aadbd95448e37eb99f8d,k10,yes
+363,6c89dadf5c396701aca9722d98e438dd,random5,no
+363,6c89dadf5c396701aca9722d98e438dd,k3,no
+363,6c89dadf5c396701aca9722d98e438dd,k10,no
+364,553807928885bd1ed9a0d3330e155379,random5,no
+364,553807928885bd1ed9a0d3330e155379,k3,no
+364,553807928885bd1ed9a0d3330e155379,k10,no
+365,2a561337bbfb915723225a96f97b33d8,random5,lymph nodes
+365,2a561337bbfb915723225a96f97b33d8,k3,heart
+365,2a561337bbfb915723225a96f97b33d8,k10,heart
+366,4c7231dffff693928c0fdc91fcf7cefc,random5,no
+366,4c7231dffff693928c0fdc91fcf7cefc,k3,no
+366,4c7231dffff693928c0fdc91fcf7cefc,k10,no
+367,cc48b0131500e8aa56c5a759dfba7580,random5,Recovered ducts in hepatobiliary system
+367,cc48b0131500e8aa56c5a759dfba7580,k3,Microthrombi
+367,cc48b0131500e8aa56c5a759dfba7580,k10,Microthrombi
+368,3cff10d273d5d1fbef8df5e1113a4141,random5,no
+368,3cff10d273d5d1fbef8df5e1113a4141,k3,no
+368,3cff10d273d5d1fbef8df5e1113a4141,k10,no
+369,9c5bc81867019ad8b4043d7b7dbfe3ea,random5,Not described.
+369,9c5bc81867019ad8b4043d7b7dbfe3ea,k3,Not specified in description.
+369,9c5bc81867019ad8b4043d7b7dbfe3ea,k10,Not described.
+370,ba657e32641dc423f386d0dc601e82e1,random5,yes
+370,ba657e32641dc423f386d0dc601e82e1,k3,yes
+370,ba657e32641dc423f386d0dc601e82e1,k10,yes
+371,0364a014bb50b6ff99682aefa031115a,random5,no
+371,0364a014bb50b6ff99682aefa031115a,k3,yes
+371,0364a014bb50b6ff99682aefa031115a,k10,yes
+372,fe2c60ff70f36c67b3d150a091b2ffcd,random5,Rocky Mountain spotted fever — not described.
+372,fe2c60ff70f36c67b3d150a091b2ffcd,k3,Rocky Mountain spotted fever is a bacterial infection causing skin rash and vasculitis.
+372,fe2c60ff70f36c67b3d150a091b2ffcd,k10,"Disease caused by Rickettsia rickettsii, affecting blood vessels."
+373,e146da623f4165827523c1142eb32528,random5,no
+373,e146da623f4165827523c1142eb32528,k3,yes
+373,e146da623f4165827523c1142eb32528,k10,yes
+374,29ce883dcbaff8bad284a72befe9e16f,random5,Sebaceous cyst
+374,29ce883dcbaff8bad284a72befe9e16f,k3,Fibrous meningioma on right petrous bone
+374,29ce883dcbaff8bad284a72befe9e16f,k10,Fibrous meningioma on right petrous bone
+375,b26646ad3a2a92ce296ddaa150128ce7,random5,abdomen
+375,b26646ad3a2a92ce296ddaa150128ce7,k3,pancreas
+375,b26646ad3a2a92ce296ddaa150128ce7,k10,pancreas
+376,b2aa88ae80c3363c67a0e34fc0226e13,random5,Retroperitoneal liposarcoma
+376,b2aa88ae80c3363c67a0e34fc0226e13,k3,Mixed mesodermal tumor of uterus
+376,b2aa88ae80c3363c67a0e34fc0226e13,k10,Mixed mesodermal tumor of uterus
+377,d0162b3789196139201b6fd1b5e8bfc4,random5,Splenomegaly and cirrhosis
+377,d0162b3789196139201b6fd1b5e8bfc4,k3,Malignant thymoma with cava invasion
+377,d0162b3789196139201b6fd1b5e8bfc4,k10,Malignant thymoma with cystic lesions and tumor invasion
+378,63b805b13b965b33adabdacb590df753,random5,Not described.
+378,63b805b13b965b33adabdacb590df753,k3,Not applicable — no mention of scolex or inbox in description.
+378,63b805b13b965b33adabdacb590df753,k10,Not described.
+379,c56757e2f0bb4e5967f1d0866abc2091,random5,no
+379,c56757e2f0bb4e5967f1d0866abc2091,k3,no
+379,c56757e2f0bb4e5967f1d0866abc2091,k10,no
+380,69e38421d5d3cff51c2b338b73aa6987,random5,Not described.
+380,69e38421d5d3cff51c2b338b73aa6987,k3,Not described in the image.
+380,69e38421d5d3cff51c2b338b73aa6987,k10,Breast cancer
+381,6c89dadf5c396701aca9722d98e438dd,random5,no
+381,6c89dadf5c396701aca9722d98e438dd,k3,no
+381,6c89dadf5c396701aca9722d98e438dd,k10,no
+382,55aeac449c6190c0d81c60d52db98564,random5,yes
+382,55aeac449c6190c0d81c60d52db98564,k3,yes
+382,55aeac449c6190c0d81c60d52db98564,k10,yes
+383,f3c59eda89dfd1c1027fa6077012617e,random5,joints
+383,f3c59eda89dfd1c1027fa6077012617e,k3,heart
+383,f3c59eda89dfd1c1027fa6077012617e,k10,heart tissue
+384,50a4cfe78f8dd0903c2959a813fae631,random5,granulation tissue
+384,50a4cfe78f8dd0903c2959a813fae631,k3,fibrosis
+384,50a4cfe78f8dd0903c2959a813fae631,k10,"wavy, eosinophilic collagen bundles"
+385,50e5858b58fd934d1e84f594e39bccbf,random5,no
+385,50e5858b58fd934d1e84f594e39bccbf,k3,no
+385,50e5858b58fd934d1e84f594e39bccbf,k10,no
+386,6bac70e02fd327ebbec0f47ac332526f,random5,Esophagus
+386,6bac70e02fd327ebbec0f47ac332526f,k3,heart
+386,6bac70e02fd327ebbec0f47ac332526f,k10,heart
+387,7bcebfdcfee1e9c972d27a59abceb5c5,random5,no
+387,7bcebfdcfee1e9c972d27a59abceb5c5,k3,no
+387,7bcebfdcfee1e9c972d27a59abceb5c5,k10,no
+388,4cdbe2e06c62a81007e65b93f1b5c233,random5,no
+388,4cdbe2e06c62a81007e65b93f1b5c233,k3,no
+388,4cdbe2e06c62a81007e65b93f1b5c233,k10,no
+389,eb6233b30c69aadbd95448e37eb99f8d,random5,no
+389,eb6233b30c69aadbd95448e37eb99f8d,k3,no
+389,eb6233b30c69aadbd95448e37eb99f8d,k10,no
+390,c4a8b28d543cd8c4ff330da8f998fd96,random5,Attrition in oral region
+390,c4a8b28d543cd8c4ff330da8f998fd96,k3,"vessel wall, thrombus, necrosed neutrophils, microabscesses"
+390,c4a8b28d543cd8c4ff330da8f998fd96,k10,"Heart failure cells, widened thickened septa, oedema, mild fibrosis"
+391,af3d3733dfb5908a835748809b7d1f87,random5,no
+391,af3d3733dfb5908a835748809b7d1f87,k3,yes
+391,af3d3733dfb5908a835748809b7d1f87,k10,yes
+392,83ea68ca1d1919ad99a7726895930083,random5,Cirrhosis due to alpha-1 antitrypsin deficiency
+392,83ea68ca1d1919ad99a7726895930083,k3,"Myocardial infarction, free wall, 6 days old"
+392,83ea68ca1d1919ad99a7726895930083,k10,"Myocardial infarction, free wall, 6 days old"
+393,b362990d395c235354c5d331a458e551,random5,lung
+393,b362990d395c235354c5d331a458e551,k3,uterus
+393,b362990d395c235354c5d331a458e551,k10,ovary
+394,870efa6bd59b0850bdceb31b4779d574,random5,No
+394,870efa6bd59b0850bdceb31b4779d574,k3,no
+394,870efa6bd59b0850bdceb31b4779d574,k10,no
+395,55aeac449c6190c0d81c60d52db98564,random5,no
+395,55aeac449c6190c0d81c60d52db98564,k3,yes
+395,55aeac449c6190c0d81c60d52db98564,k10,yes
+396,ae30c9b16f9521be9f01b26d442c41dc,random5,no
+396,ae30c9b16f9521be9f01b26d442c41dc,k3,no
+396,ae30c9b16f9521be9f01b26d442c41dc,k10,no
+397,94926d34aa2d863a57b332dfa8ccb559,random5,Normal brain cross-section
+397,94926d34aa2d863a57b332dfa8ccb559,k3,Normal brain coronal section
+397,94926d34aa2d863a57b332dfa8ccb559,k10,Brain with no lesion
+398,19541132d72958b03cc4d026cf47aa81,random5,no
+398,19541132d72958b03cc4d026cf47aa81,k3,yes
+398,19541132d72958b03cc4d026cf47aa81,k10,yes
+399,b41ecaf2703c12b76c3ad01c547d560f,random5,testicular interstitium
+399,b41ecaf2703c12b76c3ad01c547d560f,k3,right middle cerebral artery
+399,b41ecaf2703c12b76c3ad01c547d560f,k10,brain
+400,63b805b13b965b33adabdacb590df753,random5,Ectocysts (intermedians)
+400,63b805b13b965b33adabdacb590df753,k3,Not described in the given text.
+400,63b805b13b965b33adabdacb590df753,k10,Not specified in description.
+401,146fca4beb1620b710c7b6389ac0b5b3,random5,Scattered singly or in small clusters
+401,146fca4beb1620b710c7b6389ac0b5b3,k3,Scattered singly or in small clusters
+401,146fca4beb1620b710c7b6389ac0b5b3,k10,Scattered singly or in small clusters
+402,5ceb37b649ddf92bc8e4658538152564,random5,no
+402,5ceb37b649ddf92bc8e4658538152564,k3,no
+402,5ceb37b649ddf92bc8e4658538152564,k10,yes
+403,29ce883dcbaff8bad284a72befe9e16f,random5,no
+403,29ce883dcbaff8bad284a72befe9e16f,k3,no
+403,29ce883dcbaff8bad284a72befe9e16f,k10,no
+404,19541132d72958b03cc4d026cf47aa81,random5,no
+404,19541132d72958b03cc4d026cf47aa81,k3,yes
+404,19541132d72958b03cc4d026cf47aa81,k10,yes
+405,01b7e6eb261fc8902d0dd9bcf87f753d,random5,no
+405,01b7e6eb261fc8902d0dd9bcf87f753d,k3,yes
+405,01b7e6eb261fc8902d0dd9bcf87f753d,k10,yes
+406,148b193af8c036d7d8350904828349b4,random5,yes
+406,148b193af8c036d7d8350904828349b4,k3,no
+406,148b193af8c036d7d8350904828349b4,k10,no
+407,5d349e9b993e306b2eff73f20ca33aaa,random5,no
+407,5d349e9b993e306b2eff73f20ca33aaa,k3,no
+407,5d349e9b993e306b2eff73f20ca33aaa,k10,no
+408,4f3c0f2078eabd652c4cf982475f2aba,random5,no
+408,4f3c0f2078eabd652c4cf982475f2aba,k3,no
+408,4f3c0f2078eabd652c4cf982475f2aba,k10,no
+409,b41ecaf2703c12b76c3ad01c547d560f,random5,yes
+409,b41ecaf2703c12b76c3ad01c547d560f,k3,yes
+409,b41ecaf2703c12b76c3ad01c547d560f,k10,yes
+410,0074556350c38646f9e08908bc2a1688,random5,no
+410,0074556350c38646f9e08908bc2a1688,k3,no
+410,0074556350c38646f9e08908bc2a1688,k10,no
+411,9a771f5feebe4fe4965ce1bd71a51a60,random5,Polyarteritis nodosa in the heart
+411,9a771f5feebe4fe4965ce1bd71a51a60,k3,Heart with internal structures
+411,9a771f5feebe4fe4965ce1bd71a51a60,k10,Basilar skull fracture with calvarial fractures
+412,9c5df96215886e1f3c8abd7a793d30f8,random5,Not shown in description.
+412,9c5df96215886e1f3c8abd7a793d30f8,k3,"Bilateral femoral head necrosis, subchondral sclerosis, oval radiolucent cysts, peripheral osteophyte lipping."
+412,9c5df96215886e1f3c8abd7a793d30f8,k10,Bilateral femoral head necrosis visible on pelvis x-ray in renal transplant case.
+413,4e6421842b17d099f18a50046dc7f0b8,random5,Stomach wall
+413,4e6421842b17d099f18a50046dc7f0b8,k3,colon
+413,4e6421842b17d099f18a50046dc7f0b8,k10,crypts
+414,50a4cfe78f8dd0903c2959a813fae631,random5,no
+414,50a4cfe78f8dd0903c2959a813fae631,k3,no
+414,50a4cfe78f8dd0903c2959a813fae631,k10,no
+415,9a9bc432403113be2354c4d76f09c70f,random5,no
+415,9a9bc432403113be2354c4d76f09c70f,k3,no
+415,9a9bc432403113be2354c4d76f09c70f,k10,no
+416,2a18ab7b57fcdf4a2f002a84d79a8f67,random5,no
+416,2a18ab7b57fcdf4a2f002a84d79a8f67,k3,no
+416,2a18ab7b57fcdf4a2f002a84d79a8f67,k10,no
+417,aa0594793d80c9dd8787e16e497cd56a,random5,no
+417,aa0594793d80c9dd8787e16e497cd56a,k3,yes
+417,aa0594793d80c9dd8787e16e497cd56a,k10,yes
+418,63b805b13b965b33adabdacb590df753,random5,no
+418,63b805b13b965b33adabdacb590df753,k3,no
+418,63b805b13b965b33adabdacb590df753,k10,no
+419,ba657e32641dc423f386d0dc601e82e1,random5,no
+419,ba657e32641dc423f386d0dc601e82e1,k3,no
+419,ba657e32641dc423f386d0dc601e82e1,k10,no
+420,c56757e2f0bb4e5967f1d0866abc2091,random5,no
+420,c56757e2f0bb4e5967f1d0866abc2091,k3,yes
+420,c56757e2f0bb4e5967f1d0866abc2091,k10,yes
+421,31f8fad2ad88f1482dcf8df166c9e570,random5,no
+421,31f8fad2ad88f1482dcf8df166c9e570,k3,no
+421,31f8fad2ad88f1482dcf8df166c9e570,k10,no
+422,dd78a5e618bb3b8117f222bfc58043a4,random5,no
+422,dd78a5e618bb3b8117f222bfc58043a4,k3,no
+422,dd78a5e618bb3b8117f222bfc58043a4,k10,no
+423,9c5bc81867019ad8b4043d7b7dbfe3ea,random5,eosinophilic swelling of occasional cells
+423,9c5bc81867019ad8b4043d7b7dbfe3ea,k3,Tumor cells
+423,9c5bc81867019ad8b4043d7b7dbfe3ea,k10,Malignant hepatocytes
+424,fb5a85481f43b83bcd0be36e10a04263,random5,no
+424,fb5a85481f43b83bcd0be36e10a04263,k3,no
+424,fb5a85481f43b83bcd0be36e10a04263,k10,no
+425,cc48b0131500e8aa56c5a759dfba7580,random5,no
+425,cc48b0131500e8aa56c5a759dfba7580,k3,yes
+425,cc48b0131500e8aa56c5a759dfba7580,k10,yes
+426,49e55b83a61496240c72592363252179,random5,no
+426,49e55b83a61496240c72592363252179,k3,no
+426,49e55b83a61496240c72592363252179,k10,no
+427,0bbe5d1b44d9a9b8d162a8c71446e8e5,random5,no
+427,0bbe5d1b44d9a9b8d162a8c71446e8e5,k3,no
+427,0bbe5d1b44d9a9b8d162a8c71446e8e5,k10,no
+428,6ae4126d1f53ec6a5b08f64ad83bdabc,random5,fibrous connective tissue lesion
+428,6ae4126d1f53ec6a5b08f64ad83bdabc,k3,Lungs with hyaline membrane disease
+428,6ae4126d1f53ec6a5b08f64ad83bdabc,k10,Lungs with hyaline membrane disease
+429,d75125e456c405107e11cded6d68d498,random5,Sclerotic bone
+429,d75125e456c405107e11cded6d68d498,k3,Mild dysplasia of cervix
+429,d75125e456c405107e11cded6d68d498,k10,Mild dysplasia of cervix
+430,1b275d7c3d2e0bf0f2cead12fb395b42,random5,no
+430,1b275d7c3d2e0bf0f2cead12fb395b42,k3,yes
+430,1b275d7c3d2e0bf0f2cead12fb395b42,k10,yes
+431,3c85551d57f589b93ed0ae8e3969293f,random5,Yes
+431,3c85551d57f589b93ed0ae8e3969293f,k3,yes
+431,3c85551d57f589b93ed0ae8e3969293f,k10,yes
+432,2a18ab7b57fcdf4a2f002a84d79a8f67,random5,Thyroid goiter
+432,2a18ab7b57fcdf4a2f002a84d79a8f67,k3,Left ventricular hypertrophy
+432,2a18ab7b57fcdf4a2f002a84d79a8f67,k10,Left ventricular hypertrophy
+433,4121b19648c87822f7e91260441eb18c,random5,no
+433,4121b19648c87822f7e91260441eb18c,k3,yes
+433,4121b19648c87822f7e91260441eb18c,k10,no
+434,e4bfc5695bfacf020e98bc88e413eb6d,random5,no
+434,e4bfc5695bfacf020e98bc88e413eb6d,k3,no
+434,e4bfc5695bfacf020e98bc88e413eb6d,k10,no
+435,e146da623f4165827523c1142eb32528,random5,"Tumour with cystic, friable, grey-white cut surface extending into muscle"
+435,e146da623f4165827523c1142eb32528,k3,Granulomas and giant cells
+435,e146da623f4165827523c1142eb32528,k10,Granulomas and giant cells
+436,9a771f5feebe4fe4965ce1bd71a51a60,random5,Heart with polyarteritis nodosa
+436,9a771f5feebe4fe4965ce1bd71a51a60,k3,Heart with internal structures; thromboemboli not clearly depicted in lungs.
+436,9a771f5feebe4fe4965ce1bd71a51a60,k10,Basilar skull fracture with calvarial fractures.
+437,8eadedf8854d37e0f0146a96fe44de33,random5,no
+437,8eadedf8854d37e0f0146a96fe44de33,k3,yes
+437,8eadedf8854d37e0f0146a96fe44de33,k10,yes
+438,f19aae7e9e81fe9678f69b1677d11aca,random5,Sacrococcygeal teratoma with muscle and fat
+438,f19aae7e9e81fe9678f69b1677d11aca,k3,Squamous cell carcinoma of the larynx
+438,f19aae7e9e81fe9678f69b1677d11aca,k10,Laryngeal ulceration with candida infection in oral cavity
+439,217ab0b1933a99ab7e91fce72cc2474f,random5,no
+439,217ab0b1933a99ab7e91fce72cc2474f,k3,no
+439,217ab0b1933a99ab7e91fce72cc2474f,k10,no
+440,7ef6816e464ee88fc4e0a086438a667b,random5,no
+440,7ef6816e464ee88fc4e0a086438a667b,k3,yes
+440,7ef6816e464ee88fc4e0a086438a667b,k10,no
+441,c27ed21d546545447f351dee75662cad,random5,no
+441,c27ed21d546545447f351dee75662cad,k3,no
+441,c27ed21d546545447f351dee75662cad,k10,no
+442,2a18ab7b57fcdf4a2f002a84d79a8f67,random5,thyroid
+442,2a18ab7b57fcdf4a2f002a84d79a8f67,k3,heart
+442,2a18ab7b57fcdf4a2f002a84d79a8f67,k10,heart
+443,7ad4cd840d3b083e6a81a1b9ed8a8906,random5,lesion
+443,7ad4cd840d3b083e6a81a1b9ed8a8906,k3,lesion
+443,7ad4cd840d3b083e6a81a1b9ed8a8906,k10,abscesses
+444,83ea68ca1d1919ad99a7726895930083,random5,no
+444,83ea68ca1d1919ad99a7726895930083,k3,no
+444,83ea68ca1d1919ad99a7726895930083,k10,no
+445,ead34c129aa85a09f9e8daacba82c91a,random5,ring form within blood-filled vascular space
+445,ead34c129aa85a09f9e8daacba82c91a,k3,vascular changes and fibrosis
+445,ead34c129aa85a09f9e8daacba82c91a,k10,Inflammatory response
+446,1b275d7c3d2e0bf0f2cead12fb395b42,random5,Congestion and early ischemic necrosis
+446,1b275d7c3d2e0bf0f2cead12fb395b42,k3,Resolving acute rejection in liver
+446,1b275d7c3d2e0bf0f2cead12fb395b42,k10,"Inflammatory infiltrates, architectural disruption"
+447,7bcebfdcfee1e9c972d27a59abceb5c5,random5,no
+447,7bcebfdcfee1e9c972d27a59abceb5c5,k3,no
+447,7bcebfdcfee1e9c972d27a59abceb5c5,k10,no
+448,2f72e30d4fe4cd2bd8df65b34d250bce,random5,Fetal hand joint lesion with cartilage loss and fibrosis
+448,2f72e30d4fe4cd2bd8df65b34d250bce,k3,Fetal urinary system lesion with stripped capsule
+448,2f72e30d4fe4cd2bd8df65b34d250bce,k10,"Fetus with anencephaly, posterior view"
+449,7a340fbde52915d911e895e1381ba706,random5,lung
+449,7a340fbde52915d911e895e1381ba706,k3,gastrointestinal system
+449,7a340fbde52915d911e895e1381ba706,k10,gastrointestinal system
+450,828f3a83ff8cf0a87c1e145c583992cd,random5,"Brain lesion with inflammatory cells, consistent with glioma."
+450,828f3a83ff8cf0a87c1e145c583992cd,k3,Lymph node with cytomegalovirus infection
+450,828f3a83ff8cf0a87c1e145c583992cd,k10,Lymph node with cytomegalovirus
+451,f19aae7e9e81fe9678f69b1677d11aca,random5,yes
+451,f19aae7e9e81fe9678f69b1677d11aca,k3,no
+451,f19aae7e9e81fe9678f69b1677d11aca,k10,no
+452,828f3a83ff8cf0a87c1e145c583992cd,random5,no
+452,828f3a83ff8cf0a87c1e145c583992cd,k3,no
+452,828f3a83ff8cf0a87c1e145c583992cd,k10,no
+453,5ceb37b649ddf92bc8e4658538152564,random5,no
+453,5ceb37b649ddf92bc8e4658538152564,k3,no
+453,5ceb37b649ddf92bc8e4658538152564,k10,no
+454,77135a2c8501535df1b876d3618e1c9f,random5,no
+454,77135a2c8501535df1b876d3618e1c9f,k3,no
+454,77135a2c8501535df1b876d3618e1c9f,k10,no
+455,6dc3b0d10d0affae57e59ced37b934f8,random5,hemorrhage likely due to shock
+455,6dc3b0d10d0affae57e59ced37b934f8,k3,Not specified in description.
+455,6dc3b0d10d0affae57e59ced37b934f8,k10,Not specified in description.
+456,50e5858b58fd934d1e84f594e39bccbf,random5,"Pharyngeal pouch remnant in adult, with fetus present."
+456,50e5858b58fd934d1e84f594e39bccbf,k3,Gastric or esophageal ulcer
+456,50e5858b58fd934d1e84f594e39bccbf,k10,Sacrococcygeal teratoma cross section
+457,dd78a5e618bb3b8117f222bfc58043a4,random5,no
+457,dd78a5e618bb3b8117f222bfc58043a4,k3,yes
+457,dd78a5e618bb3b8117f222bfc58043a4,k10,no
+458,8eadedf8854d37e0f0146a96fe44de33,random5,Hemorrhage from ruptured abdominal aneurysm
+458,8eadedf8854d37e0f0146a96fe44de33,k3,Amyloidosis of the brain with pituitary hyalin mass
+458,8eadedf8854d37e0f0146a96fe44de33,k10,Amyloidosis in brain with endocrine involvement
+459,f8d0d76fd7a1144ecbe3e1c78f721e20,random5,Oral lesion with collagen bands and lacunar RS cells
+459,f8d0d76fd7a1144ecbe3e1c78f721e20,k3,Acute organized lung infarct
+459,f8d0d76fd7a1144ecbe3e1c78f721e20,k10,Acute organized lung infarct
+460,0364a014bb50b6ff99682aefa031115a,random5,Hematologic elements and tissue architecture
+460,0364a014bb50b6ff99682aefa031115a,k3,Intranuclear inclusion bodies in neurons
+460,0364a014bb50b6ff99682aefa031115a,k10,Herpes encephalitis with inclusion bodies
+461,687479058dde96d103ae66554284153c,random5,bacterial meningitis
+461,687479058dde96d103ae66554284153c,k3,Toxoplasmosis
+461,687479058dde96d103ae66554284153c,k10,Structural abnormalities consistent with toxoplasmosis
+462,3c85551d57f589b93ed0ae8e3969293f,random5,no
+462,3c85551d57f589b93ed0ae8e3969293f,k3,No
+462,3c85551d57f589b93ed0ae8e3969293f,k10,No
+463,9bfeb483a7c8e0c889fa7583790b1e16,random5,Diffuse alveolar damage
+463,9bfeb483a7c8e0c889fa7583790b1e16,k3,"Bacterial infection in lung tissue, bronchopneumonia"
+463,9bfeb483a7c8e0c889fa7583790b1e16,k10,Bacterial infection in lung tissue
+464,dca50dd64974f19b4751418588781783,random5,Amyloid deposition appears dark tan and firm.
+464,dca50dd64974f19b4751418588781783,k3,Not specified in description.
+464,dca50dd64974f19b4751418588781783,k10,Not specified in description.
+465,9578f8a0877d9e218f9f6d607aedb16d,random5,Necrotizing lesion in lymph node due to tuberculosis
+465,9578f8a0877d9e218f9f6d607aedb16d,k3,Hepatobiliary pathology with possible primary biliary cirrhosis or recurrent hepatitis C virus.
+465,9578f8a0877d9e218f9f6d607aedb16d,k10,Primary biliary cirrhosis with hepatobiliary and liver pathology
+466,4f6aa4fb3da1fb2abbe475c4f0181f16,random5,no
+466,4f6aa4fb3da1fb2abbe475c4f0181f16,k3,yes
+466,4f6aa4fb3da1fb2abbe475c4f0181f16,k10,yes
+467,4f3c0f2078eabd652c4cf982475f2aba,random5,Kidney lesion
+467,4f3c0f2078eabd652c4cf982475f2aba,k3,Healed spleen infarct with fibrotic scar
+467,4f3c0f2078eabd652c4cf982475f2aba,k10,Healing spleen infarct with fibrotic scar
+468,63458bc87b98df56eee7ec282111fa0c,random5,Not specified in description.
+468,63458bc87b98df56eee7ec282111fa0c,k3,Not specified in description.
+468,63458bc87b98df56eee7ec282111fa0c,k10,"T lymphocytes — nuclei labeled by immunohistochemistry (e.g., CD3 stain)"
+469,094eb0bc82c9411b69d2b7fd56db3967,random5,Cryptosporidia in colon
+469,094eb0bc82c9411b69d2b7fd56db3967,k3,Pancreatic fat necrosis
+469,094eb0bc82c9411b69d2b7fd56db3967,k10,Pancreatic fat necrosis
+470,ca440d604ae476fea08bd9c717acaaf6,random5,no
+470,ca440d604ae476fea08bd9c717acaaf6,k3,no
+470,ca440d604ae476fea08bd9c717acaaf6,k10,no
+471,b362990d395c235354c5d331a458e551,random5,no
+471,b362990d395c235354c5d331a458e551,k3,no
+471,b362990d395c235354c5d331a458e551,k10,no
+472,69e38421d5d3cff51c2b338b73aa6987,random5,no
+472,69e38421d5d3cff51c2b338b73aa6987,k3,no
+472,69e38421d5d3cff51c2b338b73aa6987,k10,no
+473,ead34c129aa85a09f9e8daacba82c91a,random5,no
+473,ead34c129aa85a09f9e8daacba82c91a,k3,no
+473,ead34c129aa85a09f9e8daacba82c91a,k10,no
+474,ae30c9b16f9521be9f01b26d442c41dc,random5,"Peritoneal carcinomatosis with implants on uterine and ovarian serosal surfaces, adenocarcinoma."
+474,ae30c9b16f9521be9f01b26d442c41dc,k3,Medulloblastoma
+474,ae30c9b16f9521be9f01b26d442c41dc,k10,"Brain tumor, medulloblastoma"
+475,6814d34614abf4251e65f9d570d1a886,random5,no
+475,6814d34614abf4251e65f9d570d1a886,k3,no
+475,6814d34614abf4251e65f9d570d1a886,k10,no
+476,49e55b83a61496240c72592363252179,random5,not described in provided text
+476,49e55b83a61496240c72592363252179,k3,lymphoid follicle
+476,49e55b83a61496240c72592363252179,k10,lymphoid follicles
+477,dfa64906f9304d232d768622f1515037,random5,no
+477,dfa64906f9304d232d768622f1515037,k3,no
+477,dfa64906f9304d232d768622f1515037,k10,no
+478,b3f3cb3f24b8148c146e4d9ceaf50f13,random5,"Renal pathology with enlarged, reddish kidneys and visible pelvis"
+478,b3f3cb3f24b8148c146e4d9ceaf50f13,k3,Kidney with obliterative endarteritis and sclerodema
+478,b3f3cb3f24b8148c146e4d9ceaf50f13,k10,Kidney pathology with obliterative endarteritis-sclerodema.
+479,756af477c9167a387e5df0aa4b73cb6a,random5,Prostate
+479,756af477c9167a387e5df0aa4b73cb6a,k3,oral region
+479,756af477c9167a387e5df0aa4b73cb6a,k10,oral region
+480,dfa64906f9304d232d768622f1515037,random5,"Dermatological lesions on face, neck, torso"
+480,dfa64906f9304d232d768622f1515037,k3,Meningococcemia with petechiae
+480,dfa64906f9304d232d768622f1515037,k10,Meningococcemia with petechiae
+481,3cff10d273d5d1fbef8df5e1113a4141,random5,Skeletal muscle atrophy with soft tissue involvement
+481,3cff10d273d5d1fbef8df5e1113a4141,k3,Intraductal papillomatosis
+481,3cff10d273d5d1fbef8df5e1113a4141,k10,Intraductal papillomatosis
+482,a846c2a73cbbf3e663330634c4795b3c,random5,ascending aorta
+482,a846c2a73cbbf3e663330634c4795b3c,k3,limited to descending aorta
+482,a846c2a73cbbf3e663330634c4795b3c,k10,descending aorta
+483,0074556350c38646f9e08908bc2a1688,random5,yes
+483,0074556350c38646f9e08908bc2a1688,k3,no
+483,0074556350c38646f9e08908bc2a1688,k10,no
+484,687479058dde96d103ae66554284153c,random5,yes
+484,687479058dde96d103ae66554284153c,k3,yes
+484,687479058dde96d103ae66554284153c,k10,no
+485,4e6421842b17d099f18a50046dc7f0b8,random5,Not specified in description.
+485,4e6421842b17d099f18a50046dc7f0b8,k3,Not specified in description.
+485,4e6421842b17d099f18a50046dc7f0b8,k10,Neutrophils
+486,18d56704bf32524a5b27f90daf16b0b4,random5,no
+486,18d56704bf32524a5b27f90daf16b0b4,k3,yes
+486,18d56704bf32524a5b27f90daf16b0b4,k10,no
+487,b3f3cb3f24b8148c146e4d9ceaf50f13,random5,no
+487,b3f3cb3f24b8148c146e4d9ceaf50f13,k3,no
+487,b3f3cb3f24b8148c146e4d9ceaf50f13,k10,no
+488,31a1a3f47c5348ba051e6a1295939446,random5,no
+488,31a1a3f47c5348ba051e6a1295939446,k3,no
+488,31a1a3f47c5348ba051e6a1295939446,k10,no
+489,e19afbceb86f960cc4501fedd7893389,random5,no
+489,e19afbceb86f960cc4501fedd7893389,k3,no
+489,e19afbceb86f960cc4501fedd7893389,k10,no
+490,e146da623f4165827523c1142eb32528,random5,soft tissue tumor
+490,e146da623f4165827523c1142eb32528,k3,Lungs
+490,e146da623f4165827523c1142eb32528,k10,Lungs
+491,dd083e394eeac3190c6262713905091e,random5,"Cribriform pattern, papillary intraductal adenocarcinoma"
+491,dd083e394eeac3190c6262713905091e,k3,Amyloid deposition in pancreatic islets
+491,dd083e394eeac3190c6262713905091e,k10,Normal anterior pituitary gland histology
+492,4f6aa4fb3da1fb2abbe475c4f0181f16,random5,no
+492,4f6aa4fb3da1fb2abbe475c4f0181f16,k3,no
+492,4f6aa4fb3da1fb2abbe475c4f0181f16,k10,no
+493,870efa6bd59b0850bdceb31b4779d574,random5,Inflammatory cells
+493,870efa6bd59b0850bdceb31b4779d574,k3,Peptide hormone-producing cells
+493,870efa6bd59b0850bdceb31b4779d574,k10,"Amyloid deposition, glandular structures, hormone-expressing cells"
+494,2f72e30d4fe4cd2bd8df65b34d250bce,random5,no
+494,2f72e30d4fe4cd2bd8df65b34d250bce,k3,no
+494,2f72e30d4fe4cd2bd8df65b34d250bce,k10,no
+495,094eb0bc82c9411b69d2b7fd56db3967,random5,colon
+495,094eb0bc82c9411b69d2b7fd56db3967,k3,pancreas
+495,094eb0bc82c9411b69d2b7fd56db3967,k10,pancreas
+496,756af477c9167a387e5df0aa4b73cb6a,random5,Prostate lesion and cystitis
+496,756af477c9167a387e5df0aa4b73cb6a,k3,Necrotizing sialometaplasia
+496,756af477c9167a387e5df0aa4b73cb6a,k10,Necrotizing sialometaplasia
+497,3cff10d273d5d1fbef8df5e1113a4141,random5,Skeletal muscle atrophy with soft tissue involvement
+497,3cff10d273d5d1fbef8df5e1113a4141,k3,Intraductal papillomatosis
+497,3cff10d273d5d1fbef8df5e1113a4141,k10,Intraductal papillomatosis
+498,77135a2c8501535df1b876d3618e1c9f,random5,thermal burn affecting the lung
+498,77135a2c8501535df1b876d3618e1c9f,k3,Extensive vascular lesions
+498,77135a2c8501535df1b876d3618e1c9f,k10,Extensive lesions in cardiovascular and vasculature systems
+499,ead34c129aa85a09f9e8daacba82c91a,random5,Congestion
+499,ead34c129aa85a09f9e8daacba82c91a,k3,Radiation-induced salivary gland changes
+499,ead34c129aa85a09f9e8daacba82c91a,k10,Congestion
+500,31a1a3f47c5348ba051e6a1295939446,random5,no
+500,31a1a3f47c5348ba051e6a1295939446,k3,no
+500,31a1a3f47c5348ba051e6a1295939446,k10,no
+501,9b3e8af68ddd9b39867ba1732b985b25,random5,Macerated stillborn with widespread skin lesions
+501,9b3e8af68ddd9b39867ba1732b985b25,k3,Metastatic carcinoma lesions on skin and tissues
+501,9b3e8af68ddd9b39867ba1732b985b25,k10,Pyoderma gangrenosum with necrotic ulcers and ecchymoses
+502,bfb7dc6b5a934ec0c4dfc394a4f594d6,random5,Skeletal system
+502,bfb7dc6b5a934ec0c4dfc394a4f594d6,k3,bone marrow and cortical bone
+502,bfb7dc6b5a934ec0c4dfc394a4f594d6,k10,joints
+503,9b3e8af68ddd9b39867ba1732b985b25,random5,no
+503,9b3e8af68ddd9b39867ba1732b985b25,k3,no
+503,9b3e8af68ddd9b39867ba1732b985b25,k10,no
+504,5aa32612d9534f7fa729437059502262,random5,yes
+504,5aa32612d9534f7fa729437059502262,k3,no
+504,5aa32612d9534f7fa729437059502262,k10,yes
+505,6ae4126d1f53ec6a5b08f64ad83bdabc,random5,fibrous connective tissue lesion
+505,6ae4126d1f53ec6a5b08f64ad83bdabc,k3,Hyaline membrane disease
+505,6ae4126d1f53ec6a5b08f64ad83bdabc,k10,Hyaline membrane disease
+506,5aa32612d9534f7fa729437059502262,random5,Thoracic spine and ribs
+506,5aa32612d9534f7fa729437059502262,k3,Extensive vascular lesions
+506,5aa32612d9534f7fa729437059502262,k10,Extensive vertebral lesions
+507,31a1a3f47c5348ba051e6a1295939446,random5,Inclusion bodies in stomach tissue due to cytomegalovirus infection.
+507,31a1a3f47c5348ba051e6a1295939446,k3,Anaplastic tumor cells invading stroma
+507,31a1a3f47c5348ba051e6a1295939446,k10,Anaplastic malignant epithelial tumor
+508,b2aa88ae80c3363c67a0e34fc0226e13,random5,no
+508,b2aa88ae80c3363c67a0e34fc0226e13,k3,no
+508,b2aa88ae80c3363c67a0e34fc0226e13,k10,no
+509,7ef6816e464ee88fc4e0a086438a667b,random5,no
+509,7ef6816e464ee88fc4e0a086438a667b,k3,yes
+509,7ef6816e464ee88fc4e0a086438a667b,k10,no
+510,4d84538bbf02477c5832eb437b4c16f4,random5,heart
+510,4d84538bbf02477c5832eb437b4c16f4,k3,heart
+510,4d84538bbf02477c5832eb437b4c16f4,k10,"heart, cardiovascular system"
+511,70200231752e3611993885e4a8e76054,random5,no
+511,70200231752e3611993885e4a8e76054,k3,no
+511,70200231752e3611993885e4a8e76054,k10,no
+512,f34061ed5ef25bee556c0097f1369d95,random5,yes
+512,f34061ed5ef25bee556c0097f1369d95,k3,yes
+512,f34061ed5ef25bee556c0097f1369d95,k10,yes
+513,8a285ad7ae88325a55a8490b13dbf36d,random5,"Lungs, liver, kidneys"
+513,8a285ad7ae88325a55a8490b13dbf36d,k3,"lungs, liver, kidneys"
+513,8a285ad7ae88325a55a8490b13dbf36d,k10,"lungs, liver, kidneys"
+514,18d56704bf32524a5b27f90daf16b0b4,random5,no
+514,18d56704bf32524a5b27f90daf16b0b4,k3,no
+514,18d56704bf32524a5b27f90daf16b0b4,k10,no
+515,643b762329d0c501c5cfbf7cace368e0,random5,Hyaline filaments at colony margin
+515,643b762329d0c501c5cfbf7cace368e0,k3,Not described.
+515,643b762329d0c501c5cfbf7cace368e0,k10,Not described in image.
+516,ecb3688aa86c976b1ac60b4726415775,random5,no
+516,ecb3688aa86c976b1ac60b4726415775,k3,yes
+516,ecb3688aa86c976b1ac60b4726415775,k10,yes
+517,b26646ad3a2a92ce296ddaa150128ce7,random5,Abdominal ulcer with crypt abscess and inflammatory infiltration
+517,b26646ad3a2a92ce296ddaa150128ce7,k3,Pancreatic fat necrosis
+517,b26646ad3a2a92ce296ddaa150128ce7,k10,Pancreatic fat necrosis
+518,f34061ed5ef25bee556c0097f1369d95,random5,no
+518,f34061ed5ef25bee556c0097f1369d95,k3,no
+518,f34061ed5ef25bee556c0097f1369d95,k10,No
+519,7ad4cd840d3b083e6a81a1b9ed8a8906,random5,no
+519,7ad4cd840d3b083e6a81a1b9ed8a8906,k3,no
+519,7ad4cd840d3b083e6a81a1b9ed8a8906,k10,no
+520,e4bfc5695bfacf020e98bc88e413eb6d,random5,Gastric polyp on x-ray barium study
+520,e4bfc5695bfacf020e98bc88e413eb6d,k3,"Large endometrial polyp, likely senile type"
+520,e4bfc5695bfacf020e98bc88e413eb6d,k10,Thyroid with adenomatous goiter
+521,8a285ad7ae88325a55a8490b13dbf36d,random5,no
+521,8a285ad7ae88325a55a8490b13dbf36d,k3,no
+521,8a285ad7ae88325a55a8490b13dbf36d,k10,no
+522,9b3e8af68ddd9b39867ba1732b985b25,random5,no
+522,9b3e8af68ddd9b39867ba1732b985b25,k3,no
+522,9b3e8af68ddd9b39867ba1732b985b25,k10,no
+523,5d349e9b993e306b2eff73f20ca33aaa,random5,Catheter
+523,5d349e9b993e306b2eff73f20ca33aaa,k3,Coronary artery
+523,5d349e9b993e306b2eff73f20ca33aaa,k10,Catheter
+524,b3f3cb3f24b8148c146e4d9ceaf50f13,random5,kidneys
+524,b3f3cb3f24b8148c146e4d9ceaf50f13,k3,kidney
+524,b3f3cb3f24b8148c146e4d9ceaf50f13,k10,urinary system
+525,9c5bc81867019ad8b4043d7b7dbfe3ea,random5,no
+525,9c5bc81867019ad8b4043d7b7dbfe3ea,k3,No
+525,9c5bc81867019ad8b4043d7b7dbfe3ea,k10,no
+526,70200231752e3611993885e4a8e76054,random5,No
+526,70200231752e3611993885e4a8e76054,k3,no
+526,70200231752e3611993885e4a8e76054,k10,yes
+527,71868fe2da8cf3c246ba14739448ad4d,random5,no
+527,71868fe2da8cf3c246ba14739448ad4d,k3,yes
+527,71868fe2da8cf3c246ba14739448ad4d,k10,yes
+528,d2415fb1f0e306666e04bf26124d30f8,random5,blastemal component and interspersed primitive tubules
+528,d2415fb1f0e306666e04bf26124d30f8,k3,alveolar rhabdomyosarcoma
+528,d2415fb1f0e306666e04bf26124d30f8,k10,alveolar rhabdomyosarcoma
+529,d477c711c411ecd67c3e706ede31b32c,random5,lung tumor
+529,d477c711c411ecd67c3e706ede31b32c,k3,"Lung tissue with respiratory structures, consistent with phlebosclerosis."
+529,d477c711c411ecd67c3e706ede31b32c,k10,Lung with phlebosclerosis and respiratory structures
+530,9c5bc81867019ad8b4043d7b7dbfe3ea,random5,no
+530,9c5bc81867019ad8b4043d7b7dbfe3ea,k3,no
+530,9c5bc81867019ad8b4043d7b7dbfe3ea,k10,no
+531,6814d34614abf4251e65f9d570d1a886,random5,Liver
+531,6814d34614abf4251e65f9d570d1a886,k3,Lungs
+531,6814d34614abf4251e65f9d570d1a886,k10,respiratory system
+532,858c932d1a9f138d80ee1839834013b3,random5,nodular tumor
+532,858c932d1a9f138d80ee1839834013b3,k3,leiomyoma
+532,858c932d1a9f138d80ee1839834013b3,k10,tumor
+533,f34061ed5ef25bee556c0097f1369d95,random5,Not described.
+533,f34061ed5ef25bee556c0097f1369d95,k3,Granulation tissue
+533,f34061ed5ef25bee556c0097f1369d95,k10,Granulation tissue
+534,4e6421842b17d099f18a50046dc7f0b8,random5,no
+534,4e6421842b17d099f18a50046dc7f0b8,k3,no
+534,4e6421842b17d099f18a50046dc7f0b8,k10,no
+535,3d36d24326ce6092a0f1ae78d08b66b8,random5,Pancreatic fat necrosis lesion
+535,3d36d24326ce6092a0f1ae78d08b66b8,k3,"Oral cavity lesion with inflammation and necrosis, likely hypopharyngeal."
+535,3d36d24326ce6092a0f1ae78d08b66b8,k10,Oral tumor with necrosis and inflammation
+536,148b193af8c036d7d8350904828349b4,random5,no
+536,148b193af8c036d7d8350904828349b4,k3,no
+536,148b193af8c036d7d8350904828349b4,k10,no
+537,b6320ed188e1c2f40f9f1754fe2630ee,random5,proximal tubule of kidney
+537,b6320ed188e1c2f40f9f1754fe2630ee,k3,urinary system
+537,b6320ed188e1c2f40f9f1754fe2630ee,k10,urinary system
+538,553807928885bd1ed9a0d3330e155379,random5,Not described in the image.
+538,553807928885bd1ed9a0d3330e155379,k3,not stated in description
+538,553807928885bd1ed9a0d3330e155379,k10,not mentioned in description
+539,6c89dadf5c396701aca9722d98e438dd,random5,central cavity
+539,6c89dadf5c396701aca9722d98e438dd,k3,drainage tract in subperiosteal shell of viable new bone
+539,6c89dadf5c396701aca9722d98e438dd,k10,drainage tract
+540,dca50dd64974f19b4751418588781783,random5,no
+540,dca50dd64974f19b4751418588781783,k3,no
+540,dca50dd64974f19b4751418588781783,k10,no
+541,dfa64906f9304d232d768622f1515037,random5,"face, neck, torso"
+541,dfa64906f9304d232d768622f1515037,k3,skin
+541,dfa64906f9304d232d768622f1515037,k10,"Face, neck, trunk"
+542,8a285ad7ae88325a55a8490b13dbf36d,random5,no
+542,8a285ad7ae88325a55a8490b13dbf36d,k3,no
+542,8a285ad7ae88325a55a8490b13dbf36d,k10,no
+543,5d349e9b993e306b2eff73f20ca33aaa,random5,no
+543,5d349e9b993e306b2eff73f20ca33aaa,k3,no
+543,5d349e9b993e306b2eff73f20ca33aaa,k10,no
+544,b6320ed188e1c2f40f9f1754fe2630ee,random5,normal proximal tubule cell in kidney
+544,b6320ed188e1c2f40f9f1754fe2630ee,k3,normal kidney
+544,b6320ed188e1c2f40f9f1754fe2630ee,k10,Kidney cut surface
+545,987f41dca2c7f8c2e258198e34178e0f,random5,Traumatic spleen rupture
+545,987f41dca2c7f8c2e258198e34178e0f,k3,Metastatic carcinoma in lymph node
+545,987f41dca2c7f8c2e258198e34178e0f,k10,Lymph node with cryptococcosis
+546,e19afbceb86f960cc4501fedd7893389,random5,no
+546,e19afbceb86f960cc4501fedd7893389,k3,no
+546,e19afbceb86f960cc4501fedd7893389,k10,no
+547,4e687d9253c4c9934f6c4ae8f1753059,random5,no
+547,4e687d9253c4c9934f6c4ae8f1753059,k3,no
+547,4e687d9253c4c9934f6c4ae8f1753059,k10,no
+548,fcb260fe043bf3195b943247e6df2c8c,random5,Hematologic lesion with infarct
+548,fcb260fe043bf3195b943247e6df2c8c,k3,Moderate acute rejection in liver
+548,fcb260fe043bf3195b943247e6df2c8c,k10,Moderate acute rejection in liver
+549,6c89dadf5c396701aca9722d98e438dd,random5,liver
+549,6c89dadf5c396701aca9722d98e438dd,k3,Not specified in description.
+549,6c89dadf5c396701aca9722d98e438dd,k10,Not specified in description.
+550,70200231752e3611993885e4a8e76054,random5,inflamed and ulcerated mucosa
+550,70200231752e3611993885e4a8e76054,k3,gastric ulcer
+550,70200231752e3611993885e4a8e76054,k10,collapsed varices
+551,4d84538bbf02477c5832eb437b4c16f4,random5,no
+551,4d84538bbf02477c5832eb437b4c16f4,k3,no
+551,4d84538bbf02477c5832eb437b4c16f4,k10,no
+552,5fba07ee3a4036b98b99981a672bc208,random5,Testicle with hemochromatosis features
+552,5fba07ee3a4036b98b99981a672bc208,k3,"Hemorrhagic lesion on hand due to tube and candida, possibly myeloproliferative syndrome with pancytopenia."
+552,5fba07ee3a4036b98b99981a672bc208,k10,Leukemia with candida infection in oral region
+553,5f91a85eedb5f1f29af4ca6e43f12b60,random5,Ileitis due to chronic ulcerative colitis
+553,5f91a85eedb5f1f29af4ca6e43f12b60,k3,Gastric injury from sulfuric acid ingestion
+553,5f91a85eedb5f1f29af4ca6e43f12b60,k10,Gastric and esophageal necrosis from sulfuric acid ingestion
+554,296a79d236e0c9df6a67cd68a054a523,random5,no
+554,296a79d236e0c9df6a67cd68a054a523,k3,yes
+554,296a79d236e0c9df6a67cd68a054a523,k10,yes
+555,219eda7367eb96c30039b4282e4eb3d3,random5,no
+555,219eda7367eb96c30039b4282e4eb3d3,k3,no
+555,219eda7367eb96c30039b4282e4eb3d3,k10,no
+556,4a8e4c09f626938259e3373bf0b79a6b,random5,Brain infarct
+556,4a8e4c09f626938259e3373bf0b79a6b,k3,Brain with frontal lobe atrophy consistent with Pick’s disease.
+556,4a8e4c09f626938259e3373bf0b79a6b,k10,"Brain with frontal lobe atrophy, Pick’s disease"
+557,146fca4beb1620b710c7b6389ac0b5b3,random5,yes
+557,146fca4beb1620b710c7b6389ac0b5b3,k3,yes
+557,146fca4beb1620b710c7b6389ac0b5b3,k10,yes
+558,e19afbceb86f960cc4501fedd7893389,random5,It does not show acute pancreatitis.
+558,e19afbceb86f960cc4501fedd7893389,k3,It does not show acute pancreatitis.
+558,e19afbceb86f960cc4501fedd7893389,k10,It does not show acute pancreatitis.
+559,50a4cfe78f8dd0903c2959a813fae631,random5,no
+559,50a4cfe78f8dd0903c2959a813fae631,k3,no
+559,50a4cfe78f8dd0903c2959a813fae631,k10,yes
+560,f19aae7e9e81fe9678f69b1677d11aca,random5,yes
+560,f19aae7e9e81fe9678f69b1677d11aca,k3,yes
+560,f19aae7e9e81fe9678f69b1677d11aca,k10,yes
+561,19541132d72958b03cc4d026cf47aa81,random5,Nodular hyperplasia with stromal proliferation
+561,19541132d72958b03cc4d026cf47aa81,k3,Perineural invasion by well differentiated adenocarcinoma in prostate
+561,19541132d72958b03cc4d026cf47aa81,k10,Perineural invasion by well differentiated adenocarcinoma in prostate
