@@ -12,6 +12,8 @@ from src.rag import build_vlm_prompt, generate, load_image_bytes, load_store, ne
 VARIANT = sys.argv[1] if len(sys.argv) > 1 else ""
 RUN = "vlm" + (f"_{VARIANT}" if VARIANT else "")
 FIELDS = "tags" in VARIANT
+LIST = "list" in VARIANT
+TOKENS = 300 if LIST else 120
 KEEP = {"random5", "k3", "k10"}
 OUT = ROOT / "data" / "outputs" / f"{RUN}_generations.csv"
 OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -35,8 +37,8 @@ for n, (split, image_id, clean) in enumerate(zip(subset["split"], subset["image_
         continue
     image = load_image_bytes(ds, img_map, split, image_id)
     for name, descs in todo:
-        prompt = build_vlm_prompt(descs, FIELDS)
+        prompt = build_vlm_prompt(descs, FIELDS, LIST)
         row = pd.DataFrame([{"split": split, "image_id": image_id, "clean": clean, "condition": name,
-                             "prompt": prompt, "output": generate(prompt, image=image)}])
+                             "prompt": prompt, "output": generate(prompt, TOKENS, image=image)}])
         row.to_csv(OUT, mode="a", header=not OUT.exists(), index=False)
     print(n, "/", len(subset))

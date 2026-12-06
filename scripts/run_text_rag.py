@@ -11,6 +11,8 @@ from src.rag import build_prompt, generate, load_store, neighbours, random_neigh
 VARIANT = sys.argv[1] if len(sys.argv) > 1 else ""  
 RUN = "text_only" + (f"_{VARIANT}" if VARIANT else "")
 FIELDS = "tags" in VARIANT
+LIST = "list" in VARIANT
+TOKENS = 300 if LIST else 120
 KEEP = {"random5", "k3", "k10"}  
 OUT = ROOT / "data" / "outputs" / f"{RUN}_generations.csv"
 OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -30,9 +32,9 @@ for n, (split, image_id, clean) in enumerate(zip(subset["split"], subset["image_
     for name, descs in conditions:
         if (image_id, name) in done:
             continue
-        prompt = build_prompt(descs, FIELDS)
+        prompt = build_prompt(descs, FIELDS, LIST)
         if prompt not in cache:
-            cache[prompt] = generate(prompt)
+            cache[prompt] = generate(prompt, TOKENS)
         row = pd.DataFrame([{"split": split, "image_id": image_id, "clean": clean,
                              "condition": name, "prompt": prompt, "output": cache[prompt]}])
         row.to_csv(OUT, mode="a", header=not OUT.exists(), index=False)

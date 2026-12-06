@@ -43,20 +43,26 @@ def random_neighbours(store, k, seed, fields=False):
     return _texts(store[2].sample(k, random_state=seed), fields)
 
 
-def build_prompt(descriptions, fields=False):
+def build_prompt(descriptions, fields=False, listing=False):
     if not descriptions:
         return "Write one sentence describing a pathology image."
     cases = "\n".join(f"{i}) {d}" for i, d in enumerate(descriptions, 1))
     note = (" Labels and location in brackets belong to that description. When you use a finding "
-        "from a case, also give its organ system or location if listed. Do not mention "
-        "anything that is missing or not listed.") if fields else ""
+            "from a case, also give its organ system or location if listed. Do not mention "
+            "anything that is missing or not listed.") if fields else ""
+    task = (
+        "List the findings from these descriptions that apply to the new image, starting with the "
+        "most similar cases, and include findings from every case. Use only findings that appear in "
+        "these descriptions. Do not add any diagnosis or detail that is not listed."
+    ) if listing else (
+        "Write one sentence describing the new image. Use only findings that appear in these "
+        "descriptions. Prefer findings shared by several of them; if they disagree, rely on the "
+        "first ones. Do not add any diagnosis or detail that is not listed."
+    )
     return (
         "These are descriptions of pathology images that look similar to a new image, "
         "listed from most to least similar:\n"
-        f"{cases}\n"
-        "Write one sentence describing the new image. Use only findings that appear in these "
-        "descriptions. Prefer findings shared by several of them; if they disagree, rely on the "
-        "first ones. Do not add any diagnosis or detail that is not listed." + note
+        f"{cases}\n" + task + note
     )
 
 
@@ -80,18 +86,24 @@ def load_image_bytes(ds, img_map, split, image_id, max_side=448):
     return buf.getvalue()
 
 
-def build_vlm_prompt(descriptions, fields=False):
+def build_vlm_prompt(descriptions, fields=False, listing=False):
     if not descriptions:
         return "Write one sentence describing this pathology image."
     cases = "\n".join(f"{i}) {d}" for i, d in enumerate(descriptions, 1))
     note = (" Labels and location in brackets belong to that description. When you use a finding "
             "from a case, also give its organ system or location if listed. Do not mention "
             "anything that is missing or not listed.") if fields else ""
+    task = (
+        "List the findings from these descriptions that fit the new image, using the image to decide "
+        "which fit and starting with the most similar cases. Take diagnoses and findings only from "
+        "these descriptions. Do not add any diagnosis that is not listed."
+    ) if listing else (
+        "Write one sentence describing the new image. Take diagnoses and findings only from these "
+        "descriptions, and use the image to decide which of them fit. "
+        "Do not add any diagnosis that is not listed."
+    )
     return (
         "This is a new pathology image. These are descriptions of similar images, "
         "listed from most to least similar:\n"
-        f"{cases}\n"
-        "Write one sentence describing the new image. Take diagnoses and findings only from these "
-        "descriptions, and use the image to decide which of them fit. "
-        "Do not add any diagnosis that is not listed." + note
+        f"{cases}\n" + task + note
     )
