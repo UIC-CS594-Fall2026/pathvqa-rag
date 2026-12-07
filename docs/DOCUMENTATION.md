@@ -24,7 +24,7 @@ I judge a description by whether a model can answer held-out PathVQA questions a
 
 ### Dataset
 
-`flaviagiammarino/path-vqa` from Hugging Face, loaded with `datasets`.
+`flaviagiammarino/path-vqa` from Hugging Face ([dataset page](https://huggingface.co/datasets/flaviagiammarino/path-vqa)), loaded with `datasets`.
 
 | Split | Rows | Unique images |
 |---|---|---|
@@ -257,7 +257,6 @@ The oracle (the image's own description, text-only) reaches 0.813 / 0.430.
 - **List runs are capped at 300 tokens.** About 31 of 150 `k10` lists in each run are over 150 words, and some are cut off. One text-only `k3` output is a repeated fragment list with a made-up tag.
 - **One 4B model on a laptop,** one run at temperature 0, one general embedding model compared with PLIP. BiomedCLIP and CONCH were not tested.
 - **No expert review.** The share of non-histology images (about 1 in 7 in a 12-image sample) is a rough guess.
-- One image shared by train and validation was meant to be excluded from validation scoring. I have not confirmed that it was.
 
 ## 8. AI usage disclosure
 

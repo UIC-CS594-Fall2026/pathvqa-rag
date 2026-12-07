@@ -29,3 +29,4 @@ Author: Piyush Sonawane (pathology RAG project)
 ## 5. Documentation
 
 - `DOCUMENTATION.md`: drafted docs and the repo layout, then edited by me.
+- `README.md`: drafted readme

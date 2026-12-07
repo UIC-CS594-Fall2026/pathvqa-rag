@@ -1,9 +1,16 @@
 # Retrieval-Augmented Descriptions for Pathology Images
 
-Code for my CS 594 (Vector Databases) course project at the University of Illinois Chicago, Fall 2026:
-**"A VectorDB + RAG Recommendation for Pathology"**
+CS 594: Vector Databases - Programming Project
+
+University of Illinois Chicago | Fall 2026  
+
+Instructor: A. Asudeh  
+
+Course website: https://asudeh.github.io/teaching/archive/cs594fall26
 
 Author: Piyush Sonawane
+
+Demo video: [Watch the video here](https://drive.google.com/file/d/1LVu95v6_01CXAgcWd8NfgBZ2Hy8Lj1oQ/view?usp=sharing)
 
 ## Overview
 
